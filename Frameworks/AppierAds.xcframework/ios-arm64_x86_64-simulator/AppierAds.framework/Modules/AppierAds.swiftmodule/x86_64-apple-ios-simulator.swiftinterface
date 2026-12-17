@@ -1,0 +1,319 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name AppierAds
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
+import AVFoundation
+import AdSupport
+import Aistra
+import AppTrackingTransparency
+import CoreGraphics
+import CoreTelephony
+import Foundation
+import StoreKit
+import Swift
+import SystemConfiguration
+import UIKit
+@preconcurrency import WebKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+import os
+@_inheritsConvenienceInitializers @objc public class APRAdExtras : ObjectiveC::NSObject {
+  @objc required override dynamic public init()
+  @objc public func set(key: AppierAds::APRDataKey, value: Any)
+  @objc public func get(key: AppierAds::APRDataKey) -> Any?
+  @objc deinit
+}
+@objc final public class APRAdUnitId : ObjectiveC::NSObject, AppierAds::APRAdUnitIdentifier {
+  @objc public init(_ adUnitId: Swift::String)
+  @objc final public func get() -> Swift::String
+  @objc final public func build() -> Swift::String
+  @objc deinit
+}
+@objc public protocol APRAdUnitIdentifier {
+  @objc func get() -> Swift::String
+  @objc func build() -> Swift::String
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class APRAds : ObjectiveC::NSObject {
+  @objc public static var shared: AppierAds::APRAds
+  @objc final public var configuration: AppierAds::APRAdsConfiguration
+  @objc final public let version: Swift::String
+  @objc final public func start(completion: ((_ success: Swift::Bool) -> Swift::Void)? = nil)
+  @objc deinit
+}
+@objc public protocol APRBannerAdDelegate {
+  @objc func onAdNoBid(_ bannerAd: AppierAds::APRBannerAd)
+  @objc func onAdLoaded(_ bannerAd: AppierAds::APRBannerAd, banner: UIKit::UIView)
+  @objc func onAdLoadedFailed(_ bannerAd: AppierAds::APRBannerAd, error: AppierAds::APRError)
+  @objc func onAdImpressionRecorded(_ bannerAd: AppierAds::APRBannerAd)
+  @objc optional func onAdImpressionRecordedFailed(_ bannerAd: AppierAds::APRBannerAd, error: AppierAds::APRError)
+  @objc func onAdClickedRecorded(_ bannerAd: AppierAds::APRBannerAd)
+  @objc optional func onAdClickedRecordedFailed(_ bannerAd: AppierAds::APRBannerAd, error: AppierAds::APRError)
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class APRBannerAd : AppierAds::AppierBaseAd {
+  @objc weak final public var delegate: (any AppierAds::APRBannerAdDelegate)?
+  @objc public init(adUnitId: any AppierAds::APRAdUnitIdentifier)
+  @objc final public func load()
+  @objc deinit
+}
+@objc public enum APRBrowserAgent : Swift::Int {
+  case native
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public enum APRDataKey : Swift::Int {
+  case adUnitId
+  case zoneId
+  case adWidth
+  case adHeight
+  case adOrientation
+  case appInfo
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public class APRError : ObjectiveC::NSObject, Swift::Error {
+  @objc override dynamic public var description: Swift::String {
+    @objc get
+  }
+  @objc public init(type: AppierAds::APRErrorType)
+  @objc deinit
+}
+@objc public enum APRErrorType : Swift::Int {
+  case noBid
+  case zoneIdError
+  case adUnitIdError
+  case networkError
+  case badRequest
+  case internalServerError
+  case invalidJson
+  case webViewError
+  case videoPlaybackError
+  case videoFileError
+  case fetchImageError
+  case unknownError
+  case dataConvertError
+  case requestNotExist
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public protocol APRInterstitialAdDelegate {
+  @objc func onAdNoBid(_ interstitialAd: AppierAds::APRInterstitialAd)
+  @objc func onAdLoaded(_ interstitialAd: AppierAds::APRInterstitialAd)
+  @objc func onAdLoadedFailed(_ interstitialAd: AppierAds::APRInterstitialAd, error: AppierAds::APRError)
+  @objc func onAdShown(_ interstitialAd: AppierAds::APRInterstitialAd)
+  @objc func onAdShownFailed(_ interstitialAd: AppierAds::APRInterstitialAd)
+  @objc func onAdDismiss(_ interstitialAd: AppierAds::APRInterstitialAd)
+  @objc func onAdClickedRecorded(_ interstitialAd: AppierAds::APRInterstitialAd)
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class APRInterstitialAd : AppierAds::AppierBaseAd {
+  @objc weak final public var delegate: (any AppierAds::APRInterstitialAdDelegate)?
+  @objc public init(adUnitId: any AppierAds::APRAdUnitIdentifier)
+  @objc final public func load()
+  @objc final public func show(from viewController: UIKit::UIViewController)
+  @objc deinit
+}
+@objc public protocol APRInterstitialVideoAdDelegate {
+  @objc func onAdNoBid(_ interstitialVideoAd: AppierAds::APRInterstitialVideoAd)
+  @objc func onAdLoaded(_ interstitialVideoAd: AppierAds::APRInterstitialVideoAd)
+  @objc func onAdLoadedFailed(_ interstitialVideoAd: AppierAds::APRInterstitialVideoAd, error: AppierAds::APRError)
+  @objc func onAdShown(_ interstitialVideoAd: AppierAds::APRInterstitialVideoAd)
+  @objc func onAdShownFailed(_ interstitialVideoAd: AppierAds::APRInterstitialVideoAd)
+  @objc func onAdDismiss(_ interstitialVideoAd: AppierAds::APRInterstitialVideoAd)
+  @objc func onAdClickedRecorded(_ interstitialVideoAd: AppierAds::APRInterstitialVideoAd)
+  @objc func onAdVideoComplete(_ interstitialVideoAd: AppierAds::APRInterstitialVideoAd)
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class APRInterstitialVideoAd : AppierAds::AppierBaseAd {
+  @objc weak final public var delegate: (any AppierAds::APRInterstitialVideoAdDelegate)?
+  @objc public init(adUnitId: any AppierAds::APRAdUnitIdentifier)
+  @objc final public func load()
+  @objc final public func show(from viewController: UIKit::UIViewController)
+  @objc deinit
+}
+@objc final public class APRLogger : ObjectiveC::NSObject {
+  @objc final public let category: Swift::String
+  @objc final public var enable: Swift::Bool {
+    @objc get
+  }
+  @objc public init(category: Swift::String)
+  final public func debug(_ message: AppierAds::LogMessage)
+  final public func info(_ message: AppierAds::LogMessage)
+  final public func warning(_ message: AppierAds::LogMessage)
+  final public func error(_ message: AppierAds::LogMessage)
+  @objc deinit
+}
+@available(swift, obsoleted: 1.0)
+extension AppierAds::APRLogger {
+  @objc final public func debugLog(_ message: Swift::String)
+  @objc final public func infoLog(_ message: Swift::String)
+  @objc final public func warningLog(_ message: Swift::String)
+  @objc final public func errorLog(_ message: Swift::String)
+}
+@objc public protocol APRNativeAdDelegate {
+  @objc func onAdLoaded(_ nativeAd: AppierAds::APRNativeAd)
+  @objc func onAdLoadedFailed(_ nativeAd: AppierAds::APRNativeAd, error: AppierAds::APRError)
+  @objc func onAdNoBid(_ nativeAd: AppierAds::APRNativeAd)
+  @objc func onAdShown(_ nativeAd: AppierAds::APRNativeAd)
+  @objc func onAdImpressionRecorded(_ nativeAd: AppierAds::APRNativeAd)
+  @objc func onAdImpressionRecordedFailed(_ nativeAd: AppierAds::APRNativeAd, error: AppierAds::APRError)
+  @objc func onAdClickedRecorded(_ nativeAd: AppierAds::APRNativeAd)
+  @objc func onAdClickedRecordedFailed(_ nativeAd: AppierAds::APRNativeAd, error: AppierAds::APRError)
+  @objc optional func onVideoStart(_ nativeAd: AppierAds::APRNativeAd)
+  @objc optional func onVideoPause(_ nativeAd: AppierAds::APRNativeAd)
+  @objc optional func onVideoResume(_ nativeAd: AppierAds::APRNativeAd)
+  @objc optional func onVideoComplete(_ nativeAd: AppierAds::APRNativeAd)
+  @objc optional func onVideoMuteChanged(_ nativeAd: AppierAds::APRNativeAd, muted: Swift::Bool)
+  @objc optional func onVideoError(_ nativeAd: AppierAds::APRNativeAd, code: Swift::String)
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class APRNativeAd : AppierAds::AppierBaseAd {
+  @objc weak final public var delegate: (any AppierAds::APRNativeAdDelegate)?
+  @objc final public var title: Swift::String? {
+    @objc get
+  }
+  @objc final public var mainText: Swift::String? {
+    @objc get
+  }
+  @objc final public var callToAction: Swift::String? {
+    @objc get
+  }
+  @objc final public var iconImage: UIKit::UIImage?
+  @objc final public var mainImage: UIKit::UIImage?
+  @objc final public var privacyInformationImage: UIKit::UIImage?
+  final public var clickDestinationUrl: Foundation::URL? {
+    get
+  }
+  final public var privacyInformationDestinationUrl: Foundation::URL? {
+    get
+  }
+  final public var clickedTrackingUrls: [Foundation::URL]? {
+    get
+  }
+  @objc public init(adUnitId: any AppierAds::APRAdUnitIdentifier)
+  @objc deinit
+  @objc final public func set(renderer: any AppierAds::APRNativeAdRendering)
+  @objc final public func loadAd()
+  @objc final public func recordImpression()
+  @objc final public func render()
+  @objc final public var hasVideoContent: Swift::Bool {
+    @objc get
+  }
+  @objc final public var mediationVideoAspectRatio: CoreFoundation::CGFloat {
+    @objc get
+  }
+  @objc final public var mediationVideoDuration: Foundation::TimeInterval {
+    @objc get
+  }
+  @objc final public var mediationVideoCurrentTime: Foundation::TimeInterval {
+    @objc get
+  }
+  @objc final public func teardownVideoAdView()
+  @objc final public func makeVideoAdView() -> UIKit::UIView?
+  @objc final public func makeMediationVideoAdView() -> UIKit::UIView?
+  @objc final public func clickAdView(sender: Any? = nil)
+  @objc final public func clickPrivacyInformationView(sender: Any? = nil)
+  @objc final public func untrackAdView()
+}
+@objc public protocol APRNativeAdRendering {
+  @objc var nativeAdTitleLabel: UIKit::UILabel? { get }
+  @objc var nativeAdMainTextLabel: UIKit::UILabel? { get }
+  @objc var nativeAdCallToActionLabel: UIKit::UILabel? { get }
+  @objc var nativeAdIconImageView: UIKit::UIImageView? { get }
+  @objc var nativeAdMainImageView: UIKit::UIImageView? { get }
+  @objc var nativeAdPrivacyInformationIconView: UIKit::UIView? { get }
+  @objc func getNativeAdClickableViews() -> [UIKit::UIView]
+}
+@objc public enum APRTestMode : Swift::Int, Swift::CustomStringConvertible {
+  public var description: Swift::String {
+    get
+  }
+  case none = 0, bid, noBid, bidWithStoreView
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@_inheritsConvenienceInitializers @objc final public class APRAdsConfiguration : ObjectiveC::NSObject {
+  @objc final public var testMode: AppierAds::APRTestMode
+  @objc final public var browserAgent: AppierAds::APRBrowserAgent
+  @objc final public var coppaApplies: Swift::Bool
+  @objc final public var gdprApplies: Swift::Bool {
+    @objc get
+    @objc set
+  }
+  @objc final public var forceGDPRApplies: Swift::Bool {
+    @objc get
+    @objc set
+  }
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc @_hasMissingDesignatedInitializers public class AppierBaseAd : ObjectiveC::NSObject {
+  public var adUnitId: any AppierAds::APRAdUnitIdentifier {
+    get
+  }
+  public var extras: AppierAds::APRAdExtras {
+    get
+  }
+  @objc public func set(extras: AppierAds::APRAdExtras)
+  @objc deinit
+}
+public struct LogMessage {
+}
+extension AppierAds::LogMessage : Swift::CustomStringConvertible {
+  public var description: Swift::String {
+    get
+  }
+}
+extension AppierAds::LogMessage : Swift::ExpressibleByStringLiteral {
+  public init(stringLiteral value: Swift::String)
+  public typealias ExtendedGraphemeClusterLiteralType = Swift::String
+  public typealias StringLiteralType = Swift::String
+  public typealias UnicodeScalarLiteralType = Swift::String
+}
+extension AppierAds::LogMessage : Swift::ExpressibleByStringInterpolation {
+  public init(stringInterpolation: AppierAds::LogMessage.AppierAds::StringInterpolation)
+  public struct StringInterpolation : Swift::StringInterpolationProtocol {
+    public init(literalCapacity: Swift::Int, interpolationCount: Swift::Int)
+    public mutating func appendLiteral(_ literal: AppierAds::LogMessage.AppierAds::StringLiteralType)
+    public mutating func appendInterpolation(_ object: Any?)
+    public typealias StringLiteralType = AppierAds::LogMessage.AppierAds::StringLiteralType
+  }
+}
+public enum NetworkStatus : Swift::String {
+  case notReachable
+  case reachableViaWiFi
+  case reachableViaCellularUnknownGeneration
+  case reachableViaCellular2G
+  case reachableViaCellular3G
+  case reachableViaCellular4G
+  case reachableViaCellular5G
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+extension AppierAds::APRBrowserAgent : Swift::Equatable {}
+extension AppierAds::APRBrowserAgent : Swift::Hashable {}
+extension AppierAds::APRBrowserAgent : Swift::RawRepresentable {}
+extension AppierAds::APRDataKey : Swift::Equatable {}
+extension AppierAds::APRDataKey : Swift::Hashable {}
+extension AppierAds::APRDataKey : Swift::RawRepresentable {}
+extension AppierAds::APRErrorType : Swift::Equatable {}
+extension AppierAds::APRErrorType : Swift::Hashable {}
+extension AppierAds::APRErrorType : Swift::RawRepresentable {}
+extension AppierAds::APRTestMode : Swift::Equatable {}
+extension AppierAds::APRTestMode : Swift::Hashable {}
+extension AppierAds::APRTestMode : Swift::RawRepresentable {}
+extension AppierAds::NetworkStatus : Swift::Equatable {}
+extension AppierAds::NetworkStatus : Swift::Hashable {}
+extension AppierAds::NetworkStatus : Swift::RawRepresentable {}

@@ -1,0 +1,6 @@
+// Build plumbing; edit Config.xcconfig instead.
+#include "../Config.xcconfig"
+
+// Lets the project open and run on the simulator before Config.xcconfig is filled in.
+PRODUCT_BUNDLE_IDENTIFIER = $(APP_BUNDLE_ID:default=com.appier.maxsample)
+DEVELOPMENT_TEAM = $(APPLE_TEAM_ID)

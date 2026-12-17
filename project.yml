@@ -1,0 +1,71 @@
+# XcodeGen spec (Appier internal). The generated .xcodeproj is committed, so customers do not need
+# XcodeGen. Regenerate after adding or moving files:  xcodegen generate
+name: AppierMAXSample
+options:
+  deploymentTarget:
+    iOS: "15.0"
+configFiles:
+  Debug: App/Base.xcconfig
+  Release: App/Base.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+schemes:
+  AppierMAXSample:
+    build:
+      targets:
+        AppierMAXSample: all
+        AppierMAXSampleTests: [test]
+    test:
+      targets: [AppierMAXSampleTests]
+    archive:
+      config: Release
+targets:
+  AppierMAXSample:
+    type: application
+    platform: iOS
+    settings:
+      base:
+        INFOPLIST_FILE: App/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_USER_SCRIPT_SANDBOXING: YES
+        OTHER_LDFLAGS: ["$(inherited)", "-ObjC"]
+    sources:
+      - path: Config.xcconfig
+        buildPhase: none
+      - path: App
+        excludes: [Info.plist, Base.xcconfig]
+    dependencies:
+      - framework: Frameworks/AppLovinSDK.xcframework
+      - framework: Frameworks/Aistra.xcframework
+      - framework: Frameworks/AppierAds.xcframework
+      - framework: Frameworks/AppierAdsApplovinMediation.xcframework
+    preBuildScripts:
+      - name: Check Config.xcconfig
+        basedOnDependencyAnalysis: false
+        script: |
+          # An archive without these would only be found broken after it was handed over.
+          level=warning; [ "$CONFIGURATION" = Release ] && level=error
+          failed=0
+          for name in MAX_SDK_KEY APP_BUNDLE_ID; do
+            eval "value=\${$name:-}"
+            if [ -z "$value" ]; then echo "$level: $name is empty. Fill it in in Config.xcconfig."; failed=1; fi
+          done
+          if [ -z "${MAX_BANNER_AD_UNIT_ID:-}${MAX_MREC_AD_UNIT_ID:-}${MAX_NATIVE_AD_UNIT_ID:-}${MAX_INTERSTITIAL_AD_UNIT_ID:-}" ]; then
+            echo "$level: no ad unit ID is set. Fill in at least one in Config.xcconfig."; failed=1
+          fi
+          if [ "$level" = error ]; then exit $failed; fi
+  AppierMAXSampleTests:
+    type: bundle.unit-test
+    platform: iOS
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.appier.maxsample.tests
+    sources: [AppTests]
+    dependencies:
+      - target: AppierMAXSample

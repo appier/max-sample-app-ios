@@ -1,0 +1,5 @@
+# `git archive` makes the customer package; these stay internal.
+/internal export-ignore
+/project.yml export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore

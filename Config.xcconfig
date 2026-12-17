@@ -1,0 +1,17 @@
+// ============================================================================
+//  The only file you need to edit.
+//  Type the value after "=", without quotes. Leave a format blank to skip it.
+// ============================================================================
+
+// AppLovin MAX > Account > General > Keys
+MAX_SDK_KEY =
+
+// AppLovin MAX > MAX > Ad Units. Appier must be enabled on each one.
+MAX_BANNER_AD_UNIT_ID =
+MAX_MREC_AD_UNIT_ID =
+MAX_NATIVE_AD_UNIT_ID =
+MAX_INTERSTITIAL_AD_UNIT_ID =
+
+// Signing. The bundle ID must be the one your MAX ad units were created for.
+APP_BUNDLE_ID =
+APPLE_TEAM_ID =

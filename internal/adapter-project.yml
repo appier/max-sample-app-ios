@@ -1,0 +1,34 @@
+# XcodeGen spec used by build_frameworks.sh to build the MAX adapter as a dynamic framework.
+# Dynamic, so MAX finds AppierMediationAdapter by name without any linker flag in the app.
+name: AppierAdsApplovinMediation
+options:
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  AppierAdsApplovinMediation:
+    type: framework
+    platform: iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.appier.AppierAdsApplovinMediation
+        GENERATE_INFOPLIST_FILE: YES
+        MARKETING_VERSION: ${ADAPTER_VERSION}
+        CURRENT_PROJECT_VERSION: "1"
+        DEFINES_MODULE: YES
+        CLANG_ENABLE_OBJC_ARC: YES
+        SKIP_INSTALL: NO
+        # The adapter headers import AppLovinSDK with the non-modular form.
+        CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES: YES
+    sources:
+      - path: Classes
+        excludes: [".gitkeep"]
+        headerVisibility: public
+      - path: AppierAdsApplovinMediation.h
+        headerVisibility: public
+    dependencies:
+      - framework: Deps/AppierAds.xcframework
+        embed: false
+      - framework: Deps/Aistra.xcframework
+        embed: false
+      - framework: Deps/AppLovinSDK.xcframework
+        embed: false

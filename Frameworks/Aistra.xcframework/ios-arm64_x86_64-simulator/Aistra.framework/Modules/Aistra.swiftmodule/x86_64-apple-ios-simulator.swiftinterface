@@ -1,0 +1,59 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.3.2 effective-5.10 (swiftlang-6.3.2.1.108 clang-2100.1.1.101)
+// swift-module-flags: -target x86_64-apple-ios12.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name Aistra
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.2
+import AVFoundation
+import AdSupport
+@_exported import Aistra
+import AppTrackingTransparency
+import CFNetwork
+import CoreTelephony
+import Foundation
+import Network
+import Swift
+import UIKit
+import WebKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc(AistraSDK) final public class AistraSDK : ObjectiveC.NSObject {
+  @objc public static func start()
+  @objc(sdkVersion) public static var version: Swift.String {
+    @objc get
+  }
+  public static func recordAdEvent(_ event: Aistra.AdEvent, bidObjId: Swift.String, meta: Aistra.AdEventMeta = .init())
+  public static func recordStoreViewDisplayed()
+  @objc public static func getData() -> Foundation.Data
+  @objc public static var userAgent: Swift.String? {
+    @objc get
+  }
+  public static var locationProvider: (any Aistra.LocationProviding)? {
+    get
+    set
+  }
+  @objc deinit
+}
+public enum AdEvent {
+  case win
+  case impression
+  case click
+  public static func == (a: Aistra.AdEvent, b: Aistra.AdEvent) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public struct AdEventMeta {
+  public let adomain: Swift.String?
+  public let bundle: Swift.String?
+  public init(adomain: Swift.String? = nil, bundle: Swift.String? = nil)
+}
+public protocol IdentifierProviding {
+  var idfv: Swift.String { get }
+  var idfa: Swift.String? { get }
+}
+public protocol LocationProviding {
+  var coordinate: (latitude: Swift.Double, longitude: Swift.Double)? { get }
+}
+extension Aistra.AdEvent : Swift.Equatable {}
+extension Aistra.AdEvent : Swift.Hashable {}

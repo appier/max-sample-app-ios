@@ -1,0 +1,6 @@
+framework module AppierAdsApplovinMediation {
+  umbrella header "AppierAdsApplovinMediation.h"
+  export *
+
+  module * { export * }
+}

@@ -1,13 +1,13 @@
 import Foundation
 
 enum AdSlot: String, CaseIterable {
-    case banner = "MAXBannerAdUnitID"
-    case mrec = "MAXMRECAdUnitID"
-    case native = "MAXNativeAdUnitID"
-    case interstitial = "MAXInterstitialAdUnitID"
+    case banner = "MAX_BANNER_AD_UNIT_ID"
+    case mrec = "MAX_MREC_AD_UNIT_ID"
+    case native = "MAX_NATIVE_AD_UNIT_ID"
+    case interstitial = "MAX_INTERSTITIAL_AD_UNIT_ID"
 }
 
-/// The values from Config.xcconfig, which reach the app through Info.plist.
+/// The values from Config.xcconfig, which reach the app through Info.plist under the same names.
 struct AppConfiguration {
     static let current = AppConfiguration(info: Bundle.main.infoDictionary ?? [:])
 
@@ -20,7 +20,7 @@ struct AppConfiguration {
             let text = (info[key] as? String ?? "").trimmingCharacters(in: CharacterSet(charactersIn: " \t\""))
             return text.isEmpty ? nil : text
         }
-        sdkKey = value("MAXSdkKey")
+        sdkKey = value("MAX_SDK_KEY")
         adUnitIDs = Dictionary(uniqueKeysWithValues: AdSlot.allCases.compactMap { slot in
             value(slot.rawValue).map { (slot, $0) }
         })

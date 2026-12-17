@@ -3,32 +3,32 @@ import XCTest
 
 final class ConfigurationTests: XCTestCase {
     func testReadsKeyAndAdUnits() {
-        let config = AppConfiguration(info: ["MAXSdkKey": "key-123456", "MAXBannerAdUnitID": "banner-id"])
+        let config = AppConfiguration(info: ["MAX_SDK_KEY": "key-123456", "MAX_BANNER_AD_UNIT_ID": "banner-id"])
         XCTAssertEqual(config.sdkKey, "key-123456")
         XCTAssertEqual(config.adUnitID(for: .banner), "banner-id")
     }
 
     func testBlankAndMissingValuesAreNotConfigured() {
-        let config = AppConfiguration(info: ["MAXSdkKey": "  ", "MAXBannerAdUnitID": ""])
+        let config = AppConfiguration(info: ["MAX_SDK_KEY": "  ", "MAX_BANNER_AD_UNIT_ID": ""])
         XCTAssertNil(config.sdkKey)
         XCTAssertNil(config.adUnitID(for: .banner))
         XCTAssertNil(config.adUnitID(for: .native))
     }
 
     func testStripsQuotesAndSpacesPastedAroundAValue() {
-        let config = AppConfiguration(info: ["MAXSdkKey": " \"key-123456\" ", "MAXNativeAdUnitID": "\"\""])
+        let config = AppConfiguration(info: ["MAX_SDK_KEY": " \"key-123456\" ", "MAX_NATIVE_AD_UNIT_ID": "\"\""])
         XCTAssertEqual(config.sdkKey, "key-123456")
         XCTAssertNil(config.adUnitID(for: .native))
     }
 
     func testRedactsKeyAndAdUnitIDsInText() {
-        let config = AppConfiguration(info: ["MAXSdkKey": "secretkey9999", "MAXBannerAdUnitID": "abcdef1234"])
+        let config = AppConfiguration(info: ["MAX_SDK_KEY": "secretkey9999", "MAX_BANNER_AD_UNIT_ID": "abcdef1234"])
         let text = config.redact("unit abcdef1234 failed for key secretkey9999")
         XCTAssertEqual(text, "unit ••••1234 failed for key [SDK key]")
     }
 
     func testRedactingDoesNotExposeShortIDs() {
-        let config = AppConfiguration(info: ["MAXBannerAdUnitID": "abcd"])
+        let config = AppConfiguration(info: ["MAX_BANNER_AD_UNIT_ID": "abcd"])
         XCTAssertEqual(config.redact("unit abcd"), "unit ••••")
     }
 }

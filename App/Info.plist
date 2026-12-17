@@ -26,15 +26,15 @@
 	<false/>
 	<key>UILaunchScreen</key>
 	<dict/>
-	<key>MAXSdkKey</key>
+	<key>MAX_SDK_KEY</key>
 	<string>$(MAX_SDK_KEY)</string>
-	<key>MAXBannerAdUnitID</key>
+	<key>MAX_BANNER_AD_UNIT_ID</key>
 	<string>$(MAX_BANNER_AD_UNIT_ID)</string>
-	<key>MAXMRECAdUnitID</key>
+	<key>MAX_MREC_AD_UNIT_ID</key>
 	<string>$(MAX_MREC_AD_UNIT_ID)</string>
-	<key>MAXNativeAdUnitID</key>
+	<key>MAX_NATIVE_AD_UNIT_ID</key>
 	<string>$(MAX_NATIVE_AD_UNIT_ID)</string>
-	<key>MAXInterstitialAdUnitID</key>
+	<key>MAX_INTERSTITIAL_AD_UNIT_ID</key>
 	<string>$(MAX_INTERSTITIAL_AD_UNIT_ID)</string>
 	<key>NSAppTransportSecurity</key>
 	<dict>

@@ -59,7 +59,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		0CFAE2CF67CA994E27E4A652 /* Aistra.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = Aistra.xcframework; path = Frameworks/Aistra.xcframework; sourceTree = "<group>"; };
+		0CFAE2CF67CA994E27E4A652 /* Aistra.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:V72QYCH5UU:Appier Inc"; lastKnownFileType = wrapper.xcframework; name = Aistra.xcframework; path = Frameworks/Aistra.xcframework; sourceTree = "<group>"; };
 		162B585C49CC8BFB5415E1DB /* AppierAdsApplovinMediation.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = AppierAdsApplovinMediation.xcframework; path = Frameworks/AppierAdsApplovinMediation.xcframework; sourceTree = "<group>"; };
 		290206C3CB520DF897F3D9F4 /* AppLovinSDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = AppLovinSDK.xcframework; path = Frameworks/AppLovinSDK.xcframework; sourceTree = "<group>"; };
 		2C7F0F13C7134B7D5DB214F5 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
@@ -74,9 +74,9 @@
 		8FEBC942A899B1F923C2CDED /* WaterfallSummary+MAX.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WaterfallSummary+MAX.swift"; sourceTree = "<group>"; };
 		95D4B46D2EDF186A7AAFC58A /* MAXService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MAXService.swift; sourceTree = "<group>"; };
 		9F80E53D5C11981CF3B89F4D /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		B1B69BC25ACF2A70B5FA2751 /* AppierMAXSample.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AppierMAXSample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B1B69BC25ACF2A70B5FA2751 /* AppierMAXSample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppierMAXSample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BB224CA0B68E868A8875F17B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		BCF2B92E957E87435703E7B1 /* AppierMAXSampleTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AppierMAXSampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCF2B92E957E87435703E7B1 /* AppierMAXSampleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AppierMAXSampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C61C78EA5A32D294222D91BC /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
 		DE5E37FF5E7E3BCA0577DC4E /* InterstitialViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterstitialViewController.swift; sourceTree = "<group>"; };
 		E19E024F38727575A2793028 /* EventLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventLog.swift; sourceTree = "<group>"; };

@@ -26,6 +26,8 @@ final class MAXService {
     func start() {
         guard !started, let sdkKey = AppConfiguration.current.sdkKey else { return }
         started = true
+        // Before iOS 14 there is no tracking prompt.
+        guard #available(iOS 14, *) else { return initializeSDK(key: sdkKey) }
         ATTrackingManager.requestTrackingAuthorization { _ in
             DispatchQueue.main.async { self.initializeSDK(key: sdkKey) }
         }
@@ -52,7 +54,11 @@ final class MAXService {
     }
 
     static var advertisingIdentifier: String? {
-        guard ATTrackingManager.trackingAuthorizationStatus == .authorized else { return nil }
+        if #available(iOS 14, *) {
+            guard ATTrackingManager.trackingAuthorizationStatus == .authorized else { return nil }
+        } else {
+            guard ASIdentifierManager.shared().isAdvertisingTrackingEnabled else { return nil }
+        }
         return ASIdentifierManager.shared().advertisingIdentifier.uuidString
     }
 

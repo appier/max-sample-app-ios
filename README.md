@@ -5,7 +5,8 @@ send the IPA to Appier. All SDKs are included; there is nothing to install.
 
 ## What you need
 
-- A Mac with Xcode 16 or later (tested with Xcode 27.2)
+- A Mac with Xcode 26 (tested with Xcode 26.3). Xcode 27 also works, but the app it builds needs
+  iOS 15 or later
 - An Apple Developer account
 - A MAX account with Appier set up as a custom network (step 1)
 
@@ -70,4 +71,5 @@ for testing keeps your production setup separate.
 
 ## Included SDKs
 
-See [Frameworks/VERSIONS.md](Frameworks/VERSIONS.md). The app needs iOS 15 or later.
+See [Frameworks/VERSIONS.md](Frameworks/VERSIONS.md). The app needs iOS 13 or later when
+built with Xcode 26.

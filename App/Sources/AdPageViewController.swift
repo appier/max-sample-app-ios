@@ -76,9 +76,7 @@ class AdPageViewController: UIViewController {
 
     @discardableResult
     func addButton(_ title: String, action: @escaping () -> Void) -> UIButton {
-        var configuration = UIButton.Configuration.filled()
-        configuration.title = title
-        let button = UIButton(configuration: configuration, primaryAction: UIAction { _ in action() })
+        let button = ActionButton(title: title, action: action)
         button.accessibilityIdentifier = title
         addContent(button)
         return button
@@ -108,6 +106,35 @@ class AdPageViewController: UIViewController {
     }
 
     @objc private func updateLog() { logLabel.text = EventLog.shared.text(source: title ?? "") }
+}
+
+/// A filled button that works from iOS 13; `UIButton.Configuration` needs iOS 15.
+private final class ActionButton: UIButton {
+    private let action: () -> Void
+
+    init(title: String, action: @escaping () -> Void) {
+        self.action = action
+        super.init(frame: .zero)
+        setTitle(title, for: .normal)
+        titleLabel?.font = .preferredFont(forTextStyle: .body)
+        titleLabel?.adjustsFontForContentSizeCategory = true
+        backgroundColor = .systemBlue
+        layer.cornerRadius = 8
+        heightAnchor.constraint(greaterThanOrEqualToConstant: 44).isActive = true
+        addTarget(self, action: #selector(tapped), for: .touchUpInside)
+    }
+
+    required init?(coder: NSCoder) { fatalError("init(coder:) is not used") }
+
+    override var intrinsicContentSize: CGSize {
+        let size = super.intrinsicContentSize
+        return CGSize(width: size.width + 32, height: size.height)
+    }
+
+    override var isEnabled: Bool { didSet { alpha = isEnabled ? 1 : 0.4 } }
+    override var isHighlighted: Bool { didSet { alpha = isHighlighted ? 0.7 : (isEnabled ? 1 : 0.4) } }
+
+    @objc private func tapped() { action() }
 }
 
 extension AdPageViewController: MAAdRevenueDelegate {

@@ -3,7 +3,7 @@
 name: AppierAdsApplovinMediation
 options:
   deploymentTarget:
-    iOS: "15.0"
+    iOS: "13.0"
 targets:
   AppierAdsApplovinMediation:
     type: framework

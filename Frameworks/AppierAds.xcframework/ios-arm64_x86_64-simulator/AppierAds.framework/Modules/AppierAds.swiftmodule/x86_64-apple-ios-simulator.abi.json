@@ -136,52 +136,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -192,10 +150,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -337,52 +337,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -393,10 +351,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -839,52 +839,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -895,10 +853,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -1398,52 +1398,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -1454,10 +1412,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -1644,17 +1644,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
             "name": "Escapable",
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -2030,17 +2030,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
             "name": "Escapable",
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -2207,24 +2207,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
           },
           {
             "kind": "Conformance",
@@ -2235,17 +2221,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -2256,13 +2235,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
@@ -2270,10 +2242,38 @@
           },
           {
             "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -2284,10 +2284,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "Error",
-            "printedName": "Error",
-            "usr": "s:s5ErrorP",
-            "mangledName": "$ss5ErrorP"
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -2969,17 +2969,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
             "name": "Escapable",
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -3504,52 +3504,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -3560,10 +3518,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -4114,52 +4114,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -4170,10 +4128,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -4489,52 +4489,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -4545,10 +4503,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -6467,52 +6467,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -6523,10 +6481,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -7296,17 +7296,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
             "name": "Escapable",
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -7938,52 +7938,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -7994,10 +7952,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -8190,52 +8190,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -8246,10 +8204,52 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -8661,13 +8661,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Escapable",
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
@@ -8675,25 +8668,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "ExpressibleByStringInterpolation",
-            "printedName": "ExpressibleByStringInterpolation",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "StringInterpolation",
-                "printedName": "StringInterpolation",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "StringInterpolation",
-                    "printedName": "AppierAds.LogMessage.StringInterpolation",
-                    "usr": "s:9AppierAds10LogMessageV19StringInterpolationV"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:s32ExpressibleByStringInterpolationP",
-            "mangledName": "$ss32ExpressibleByStringInterpolationP"
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -8760,6 +8738,28 @@
             ],
             "usr": "s:s33ExpressibleByUnicodeScalarLiteralP",
             "mangledName": "$ss33ExpressibleByUnicodeScalarLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByStringInterpolation",
+            "printedName": "ExpressibleByStringInterpolation",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "StringInterpolation",
+                "printedName": "StringInterpolation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "StringInterpolation",
+                    "printedName": "AppierAds.LogMessage.StringInterpolation",
+                    "usr": "s:9AppierAds10LogMessageV19StringInterpolationV"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s32ExpressibleByStringInterpolationP",
+            "mangledName": "$ss32ExpressibleByStringInterpolationP"
           }
         ]
       },
@@ -9182,17 +9182,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
             "name": "Escapable",
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -9499,24 +9499,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_CFObject",
-            "printedName": "_CFObject",
-            "usr": "s:14CoreFoundation9_CFObjectP",
-            "mangledName": "$s14CoreFoundation9_CFObjectP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -9527,10 +9513,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "_CFObject",
+            "printedName": "_CFObject",
+            "usr": "s:14CoreFoundation9_CFObjectP",
+            "mangledName": "$s14CoreFoundation9_CFObjectP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           }
         ]
       },
@@ -9549,6 +9549,7 @@
           "ObjC",
           "SynthesizedProtocol",
           "NonSendable",
+          "Sendable",
           "Dynamic"
         ],
         "superclassUsr": "c:objc(cs)NSObject",
@@ -9560,24 +9561,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           },
           {
             "kind": "Conformance",
@@ -9588,17 +9575,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -9609,13 +9589,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
@@ -9623,17 +9596,45 @@
           },
           {
             "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
             "name": "SendableMetatype",
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
           }
         ]
       }
@@ -9642,1855 +9643,1855 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Network\/APIRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Network\/APIRequest.swift",
       "kind": "Dictionary",
       "offset": 712,
       "length": 66,
       "value": "[(\"Content-Type\", \"application\/json\"), (\"Accept\", \"application\/json\")]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
       "kind": "IntegerLiteral",
       "offset": 2968,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
       "kind": "BooleanLiteral",
       "offset": 3001,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Banner\/Model\/APRBannerAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Banner\/Model\/APRBannerAdModel.swift",
       "kind": "StringLiteral",
       "offset": 286,
       "length": 7,
       "value": "\"skadn\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 829,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 862,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 908,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
       "kind": "IntegerLiteral",
       "offset": 63,
       "length": 6,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
       "kind": "IntegerLiteral",
       "offset": 79,
       "length": 7,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
       "kind": "IntegerLiteral",
       "offset": 96,
       "length": 8,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
       "kind": "IntegerLiteral",
       "offset": 114,
       "length": 13,
       "value": "4"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
       "kind": "IntegerLiteral",
       "offset": 137,
       "length": 7,
       "value": "5"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 200,
       "length": 11,
       "value": "\"No ad bid\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 250,
       "length": 28,
       "value": "\"Invalid or missing zone id\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 319,
       "length": 31,
       "value": "\"Invalid or missing ad unit id\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 390,
       "length": 14,
       "value": "\"Network fail\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 442,
       "length": 33,
       "value": "\"Bad request or error parameters\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 522,
       "length": 17,
       "value": "\"Ad server error\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 578,
       "length": 37,
       "value": "\"The ad contains invalid json format\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 655,
       "length": 50,
       "value": "\"Web view receives error during loading resources\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 751,
       "length": 23,
       "value": "\"Error playing a video\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 816,
       "length": 26,
       "value": "\"Error loading video file\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 885,
       "length": 19,
       "value": "\"Fetch image error\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 944,
       "length": 15,
       "value": "\"Unknown error\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 1003,
       "length": 35,
       "value": "\"Cannot convert data to data model\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 1081,
       "length": 19,
       "value": "\"Request not exist\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 81,
       "length": 11,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 102,
       "length": 13,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 125,
       "length": 12,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 147,
       "length": 10,
       "value": "4"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 167,
       "length": 19,
       "value": "5"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 196,
       "length": 11,
       "value": "6"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 217,
       "length": 12,
       "value": "7"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 239,
       "length": 18,
       "value": "8"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 267,
       "length": 14,
       "value": "9"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 291,
       "length": 15,
       "value": "10"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 316,
       "length": 12,
       "value": "11"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 338,
       "length": 16,
       "value": "12"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 364,
       "length": 15,
       "value": "13"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
       "kind": "IntegerLiteral",
       "offset": 1907,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
       "kind": "BooleanLiteral",
       "offset": 1940,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
       "kind": "BooleanLiteral",
       "offset": 2497,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
       "kind": "BooleanLiteral",
       "offset": 2536,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
       "kind": "BooleanLiteral",
       "offset": 2569,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 884,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1021,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1319,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 1702,
       "length": 34,
       "value": "\"appier_interstitial_button_close\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 1746,
       "length": 5,
       "value": "\"png\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 1756,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 1860,
       "length": 7,
       "value": "\"Close\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 2021,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 2126,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 2170,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 5238,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
       "kind": "IntegerLiteral",
       "offset": 2561,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
       "kind": "BooleanLiteral",
       "offset": 2594,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
       "kind": "BooleanLiteral",
       "offset": 3689,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
       "kind": "BooleanLiteral",
       "offset": 3718,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
       "kind": "BooleanLiteral",
       "offset": 3756,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
       "kind": "BooleanLiteral",
       "offset": 3795,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAd.swift",
       "kind": "BooleanLiteral",
       "offset": 3828,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 3238,
       "length": 202,
       "value": "\"(function () { var m = document.getElementById('mute'), u = document.getElementById('unmute'); if (m && u) { m.style.display = 'block'; u.style.display = 'none'; } })()\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 3477,
       "length": 60,
       "value": "\"showErrorMessage('An error occurred while playing video.')\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 3752,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "FloatLiteral",
       "offset": 3799,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 3839,
       "length": 25,
       "value": "\"appierInterstitialVideo\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "Array",
       "offset": 3904,
       "length": 189,
       "value": "[\"onMuteButtonClicked\", \"onCloseButtonClicked\", \"onErrorMessageCloseButtonClicked\", \"openLinearLandingUrl\", \"openEndCardLandingUrl\", \"openCustomUrl\", \"trackCustomUrl\"]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 4127,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 4164,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 4205,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 4251,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 4294,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 4328,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "Array",
       "offset": 4474,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 5920,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 5983,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 13364,
       "length": 51,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 13372,
       "length": 1,
       "value": "\": function (arg) { post('\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 13404,
       "length": 11,
       "value": "\"', arg); }\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 13444,
       "length": 5,
       "value": "\",\n\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 13466,
       "length": 333,
       "value": "\"window.Android = (function () {\n  function post(method, arg) {\n    window.webkit.messageHandlers.\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 13616,
       "length": 1,
       "value": "\".postMessage({ method: method, arg: arg === undefined ? null : arg });\n  }\n  return {\n\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/APRInterstitialVideoAdViewController.swift",
       "kind": "StringLiteral",
       "offset": 13748,
       "length": 1,
       "value": "\"\n  };\n})();\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 59,
       "length": 7,
       "value": "\"DEBUG\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 83,
       "length": 6,
       "value": "\"INFO\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 109,
       "length": 9,
       "value": "\"WARNING\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 136,
       "length": 7,
       "value": "\"ERROR\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 314,
       "length": 10,
       "value": "\"APRDebug\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 329,
       "length": 5,
       "value": "\"YES\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 544,
       "length": 9,
       "value": "\"Ads SDK\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 1355,
       "length": 29,
       "value": "\"yyyy-MM-dd HH:mm:ss.SSSSSSZ\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
       "offset": 3305,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
       "offset": 4244,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
       "offset": 4516,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "StringLiteral",
       "offset": 4772,
       "length": 25,
       "value": "\"com.appier.nativead.tap\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "BooleanLiteral",
       "offset": 5062,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "BooleanLiteral",
       "offset": 5181,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
       "offset": 22456,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
       "offset": 22624,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
       "offset": 22792,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
       "kind": "IntegerLiteral",
       "offset": 156,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
       "kind": "IntegerLiteral",
       "offset": 159,
       "length": 3,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
       "kind": "IntegerLiteral",
       "offset": 164,
       "length": 5,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
       "kind": "IntegerLiteral",
       "offset": 171,
       "length": 16,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/AdRequestQuery.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/AdRequestQuery.swift",
       "kind": "Array",
       "offset": 112,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/AppierAdsConfiguration.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/AppierAdsConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 231,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/AppierAdsConfiguration.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/AppierAdsConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 461,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/AppierAdsConfiguration.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/AppierAdsConfiguration.swift",
       "kind": "Array",
       "offset": 1104,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
       "kind": "StringLiteral",
       "offset": 394,
       "length": 18,
       "value": "\"\/v1\/sdk\/ios\/init\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
       "kind": "StringLiteral",
       "offset": 437,
       "length": 12,
       "value": "\"\/v1\/sdk\/ad\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
       "kind": "StringLiteral",
       "offset": 476,
       "length": 16,
       "value": "\"\/v2\/sdk\/ios\/ad\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
       "kind": "StringLiteral",
       "offset": 522,
       "length": 18,
       "value": "\"itunes.apple.com\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
       "kind": "StringLiteral",
       "offset": 575,
       "length": 9,
       "value": "\"\/lookup\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/AppierAdsVersion.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/AppierAdsVersion.swift",
       "kind": "StringLiteral",
       "offset": 649,
       "length": 7,
       "value": "\"2.2.0\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/AppierBaseAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/AppierBaseAd.swift",
       "kind": "BooleanLiteral",
       "offset": 202,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Security\/AprXorEnc.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Security\/AprXorEnc.swift",
       "kind": "StringLiteral",
       "offset": 666,
       "length": 5,
       "value": "\"ae1\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Security\/AprXorEnc.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Security\/AprXorEnc.swift",
       "kind": "StringLiteral",
       "offset": 707,
       "length": 66,
       "value": "\"6cxqx3vRwA41I8FvZFTjS55xWj5mjvVX2CfV0UP5ywgv0nZ6PoDUeH_it986sZWz\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Security\/AprXorEnc.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Security\/AprXorEnc.swift",
       "kind": "IntegerLiteral",
       "offset": 821,
       "length": 2,
       "value": "48"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Information\/Network\/CellularService.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Information\/Network\/CellularService.swift",
       "kind": "Array",
       "offset": 173,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/ConsentStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/ConsentStatus.swift",
       "kind": "StringLiteral",
       "offset": 112,
       "length": 14,
       "value": "\"explicit_yes\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/ConsentStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/ConsentStatus.swift",
       "kind": "StringLiteral",
       "offset": 207,
       "length": 13,
       "value": "\"explicit_no\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/ConsentStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/ConsentStatus.swift",
       "kind": "StringLiteral",
       "offset": 383,
       "length": 9,
       "value": "\"unknown\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 994,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 1046,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 1052,
       "length": 3,
       "value": "399"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Model\/InitializationResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Model\/InitializationResponse.swift",
       "kind": "StringLiteral",
       "offset": 211,
       "length": 12,
       "value": "\"skadnetids\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Interstitial\/Model\/InterstitialAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Interstitial\/Model\/InterstitialAdModel.swift",
       "kind": "StringLiteral",
       "offset": 289,
       "length": 7,
       "value": "\"skadn\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
       "kind": "StringLiteral",
       "offset": 481,
       "length": 9,
       "value": "\"#000000\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
       "kind": "StringLiteral",
       "offset": 532,
       "length": 9,
       "value": "\"#75C5FF\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
       "kind": "Array",
       "offset": 1008,
       "length": 17,
       "value": "[\"http\", \"https\"]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
       "kind": "Array",
       "offset": 2055,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
       "kind": "Array",
       "offset": 2108,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
       "kind": "IntegerLiteral",
       "offset": 2290,
       "length": 4,
       "value": "1000"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
       "kind": "StringLiteral",
       "offset": 2741,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
       "kind": "Array",
       "offset": 2865,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
       "kind": "StringLiteral",
       "offset": 2921,
       "length": 7,
       "value": "\"close\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
       "kind": "StringLiteral",
       "offset": 3016,
       "length": 13,
       "value": "\"engagedView\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdMapper.swift",
       "kind": "BooleanLiteral",
       "offset": 3218,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/Model\/InterstitialVideoAdModel.swift",
       "kind": "StringLiteral",
       "offset": 701,
       "length": 7,
       "value": "\"skadn\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Logger\/LogMessage.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Logger\/LogMessage.swift",
       "kind": "StringLiteral",
       "offset": 570,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 963,
       "length": 5,
       "value": "\"clk\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1003,
       "length": 12,
       "value": "\"impTracker\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1045,
       "length": 12,
       "value": "\"clkTracker\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1089,
       "length": 7,
       "value": "\"skadn\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1121,
       "length": 8,
       "value": "\"native\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1598,
       "length": 6,
       "value": "\"text\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1637,
       "length": 9,
       "value": "\"ctaText\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1737,
       "length": 24,
       "value": "\"privacyInformationIcon\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1797,
       "length": 24,
       "value": "\"privacyInformationLink\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 638,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
       "kind": "StringLiteral",
       "offset": 3117,
       "length": 13,
       "value": "\"sdk_version\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
       "kind": "StringLiteral",
       "offset": 3709,
       "length": 15,
       "value": "\"coppa_applies\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
       "kind": "StringLiteral",
       "offset": 3761,
       "length": 24,
       "value": "\"current_consent_status\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
       "kind": "StringLiteral",
       "offset": 3818,
       "length": 20,
       "value": "\"force_gdpr_applies\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
       "kind": "StringLiteral",
       "offset": 3866,
       "length": 14,
       "value": "\"gdpr_applies\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 325,
       "length": 6,
       "value": "\"none\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 360,
       "length": 6,
       "value": "\"wifi\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 416,
       "length": 10,
       "value": "\"cellular\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 461,
       "length": 4,
       "value": "\"2g\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 500,
       "length": 4,
       "value": "\"3g\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 539,
       "length": 4,
       "value": "\"4g\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 578,
       "length": 4,
       "value": "\"5g\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 46,
       "length": 4,
       "value": "\"ia\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 69,
       "length": 8,
       "value": "\"bundle\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 99,
       "length": 6,
       "value": "\"type\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 133,
       "length": 5,
       "value": "\"lat\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 157,
       "length": 8,
       "value": "\"locale\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 188,
       "length": 13,
       "value": "\"sdk_version\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 224,
       "length": 5,
       "value": "\"osv\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 258,
       "length": 9,
       "value": "\"min_osv\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 295,
       "length": 10,
       "value": "\"conntype\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 325,
       "length": 9,
       "value": "\"country\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 357,
       "length": 10,
       "value": "\"operator\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 392,
       "length": 15,
       "value": "\"operator_name\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 432,
       "length": 14,
       "value": "\"gdpr_applies\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 475,
       "length": 20,
       "value": "\"force_gdpr_applies\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 521,
       "length": 24,
       "value": "\"current_consent_status\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 570,
       "length": 15,
       "value": "\"coppa_applies\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 610,
       "length": 4,
       "value": "\"sw\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 639,
       "length": 4,
       "value": "\"sh\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 673,
       "length": 4,
       "value": "\"so\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 702,
       "length": 4,
       "value": "\"cb\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 755,
       "length": 11,
       "value": "\"predictid\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 787,
       "length": 11,
       "value": "\"test_mode\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 841,
       "length": 8,
       "value": "\"zoneid\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 873,
       "length": 3,
       "value": "\"w\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 901,
       "length": 3,
       "value": "\"h\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 929,
       "length": 14,
       "value": "\"interstitial\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 993,
       "length": 10,
       "value": "\"adunitid\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 1050,
       "length": 5,
       "value": "\"hwv\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 1075,
       "length": 9,
       "value": "\"pxratio\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 1109,
       "length": 14,
       "value": "\"batterylevel\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 1144,
       "length": 10,
       "value": "\"charging\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 292,
       "length": 10,
       "value": "\"fidelity\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 663,
       "length": 9,
       "value": "\"version\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 700,
       "length": 9,
       "value": "\"network\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 758,
       "length": 12,
       "value": "\"itunesitem\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 796,
       "length": 11,
       "value": "\"sourceapp\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 836,
       "length": 11,
       "value": "\"fidelity1\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 875,
       "length": 11,
       "value": "\"fidelity0\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
       "kind": "StringLiteral",
       "offset": 49,
       "length": 5,
       "value": "\"1.0\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
       "kind": "StringLiteral",
       "offset": 70,
       "length": 5,
       "value": "\"2.0\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
       "kind": "StringLiteral",
       "offset": 91,
       "length": 5,
       "value": "\"2.2\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
       "kind": "StringLiteral",
       "offset": 112,
       "length": 5,
       "value": "\"3.0\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
       "kind": "StringLiteral",
       "offset": 133,
       "length": 5,
       "value": "\"4.0\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Information\/TrackingAuthorization.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Information\/TrackingAuthorization.swift",
       "kind": "StringLiteral",
       "offset": 127,
       "length": 38,
       "value": "\"00000000-0000-0000-0000-000000000000\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VASTModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VASTModel.swift",
       "kind": "Array",
       "offset": 3070,
       "length": 62,
       "value": "[\"video\/mp4\", \"video\/quicktime\", \"video\/x-m4v\"]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VASTModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VASTModel.swift",
       "kind": "BooleanLiteral",
       "offset": 3388,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VASTModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VASTModel.swift",
       "kind": "BooleanLiteral",
       "offset": 3428,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
       "kind": "StringLiteral",
       "offset": 1820,
       "length": 5,
       "value": "\"400\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
       "kind": "StringLiteral",
       "offset": 1855,
       "length": 5,
       "value": "\"401\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
       "kind": "StringLiteral",
       "offset": 1891,
       "length": 5,
       "value": "\"402\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
       "kind": "StringLiteral",
       "offset": 1925,
       "length": 5,
       "value": "\"403\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
       "kind": "StringLiteral",
       "offset": 1959,
       "length": 5,
       "value": "\"405\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
       "kind": "StringLiteral",
       "offset": 1989,
       "length": 5,
       "value": "\"430\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
       "kind": "StringLiteral",
       "offset": 2020,
       "length": 5,
       "value": "\"431\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAd.swift",
       "kind": "Array",
       "offset": 4397,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4014,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4173,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4213,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4252,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4439,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4629,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4667,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4936,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
       "kind": "FloatLiteral",
       "offset": 5747,
       "length": 3,
       "value": "0.2"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 6587,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 23821,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 25640,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
       "kind": "FloatLiteral",
       "offset": 477,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
       "kind": "FloatLiteral",
       "offset": 712,
       "length": 4,
       "value": "0.45"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
       "kind": "FloatLiteral",
       "offset": 819,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 1005,
       "length": 4,
       "value": "1000"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 2905,
       "length": 4,
       "value": "5000"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 3023,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 3105,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
       "kind": "StringLiteral",
       "offset": 775,
       "length": 30,
       "value": "\"com.appier.ads.video-overlay\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
       "kind": "IntegerLiteral",
       "offset": 3917,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
       "kind": "StringLiteral",
       "offset": 3956,
       "length": 30,
       "value": "\"com.appier.ads.video-overlay\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 4001,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
       "kind": "IntegerLiteral",
       "offset": 4251,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
       "kind": "IntegerLiteral",
       "offset": 4257,
       "length": 3,
       "value": "300"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/InterstitialVideo\/VideoOverlayLoader.swift",
       "kind": "StringLiteral",
       "offset": 4783,
       "length": 7673,
       "value": "\"<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Controller<\/title>\n  <style>\n    body {\n      padding: 0;\n      margin: 0;\n    }\n\n    #wrapper {\n      width: 100vw;\n      height: 100vh;\n    }\n\n    #mute-btn {\n      position: absolute;\n      left: 9px;\n      top: 12px;\n      width: 48px;\n      height: 48px;\n      display: block;\n    }\n\n    #skip-countdown {\n      position: absolute;\n      right: 16px;\n      top: 22px;\n      width: 85px;\n      height: 28px;\n      border-radius: 16px;\n      display: none;\n      background: #F2F2F2;\n      font-size: 14px;\n      line-height: 28px;\n      text-align: center;\n      padding: 0 8px;\n    }\n\n    #close-btn {\n      position: absolute;\n      right: 9px;\n      top: 12px;\n      width: 48px;\n      height: 48px;\n      display: none;\n    }\n\n    #message-box {\n      display: none;\n      position: absolute;\n      left: 30px;\n      right: 30px;\n      top: 35%;\n      box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.30);\n      background: #FFFFFF;\n      border-radius: 2px;\n      padding: 20px;\n      font-family: Open Sans;\n      font-size: 16px;\n    }\n    #message-box-message {\n      text-align: center;\n    }\n    #message-box-control {\n      position: relative;\n      padding-top: 20px;\n    }\n    #message-box-control .button {\n      float: right;\n      min-width: 20px;\n      line-height: 20px;\n      text-align: center;\n      background: #1440E5;\n      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);\n      border-radius: 4px;\n      color: #FFF;\n      padding: 8px 16px;\n      margin-left: 10px;\n    }\n  <\/style>\n<\/head>\n<body>\n\n  <script>\n    var UNCLICKABLE_TIME_INTERVAL = 1000;\n    var previousTimeStamp = null;\n    var isRewarded = false;\n    var isSkippable = false;\n\n    \/\/ Will be called on load\n    function setIsRewarded(rewarded) {\n      isRewarded = rewarded;\n    }\n    \/\/ Will be called on load\n    function setIsSkippable(skippable) {\n      isSkippable = skippable;\n      if (skippable) {\n        document.getElementById(\"skip-countdown\").style.display = \"block\";\n      }\n    }\n\n    function isClickable() {\n      var timeStamp = window.event.timeStamp;\n      if (previousTimeStamp == null || timeStamp - previousTimeStamp > UNCLICKABLE_TIME_INTERVAL) {\n        previousTimeStamp = timeStamp;\n        return true;\n      }\n      previousTimeStamp = timeStamp;\n      return false;\n    }\n\n    function onMuteButtonClicked() {\n      var event = window.event;\n      event.stopPropagation();\n      var mutePath = document.getElementById(\"mute\");\n      var unmutePath = document.getElementById(\"unmute\");\n      if (window.getComputedStyle(mutePath).display === \"none\") {\n        mutePath.style.display = \"block\";\n        unmutePath.style.display = \"none\";\n        Android.onMuteButtonClicked(true);\n      } else {\n        mutePath.style.display = \"none\";\n        unmutePath.style.display = \"block\";\n        Android.onMuteButtonClicked(false);\n      }\n    }\n\n    function onCloseButtonClicked() {\n      var event = window.event;\n      event.stopPropagation();\n      Android.onCloseButtonClicked();\n    }\n\n    function onOverlayClicked() {\n      if (isClickable()) {\n        Android.openLinearLandingUrl();\n      }\n    }\n\n    function onErrorMessageCloseButtonClicked() {\n      var event = window.event;\n      event.stopPropagation();\n      Android.onErrorMessageCloseButtonClicked();\n    }\n\n    function dummyClicked() {\n      return;\n    }\n\n    function setCountDownTimer(second) {\n      document.getElementById(\"skip-countdown\").innerHTML = second + \"s to skip\";\n      if (second <= 0) {\n        showCloseButton();\n      }\n    }\n\n    function showCloseButton() {\n      document.getElementById(\"skip-countdown\").style.display = \"none\";\n      document.getElementById(\"close-btn\").style.display = \"block\";\n    }\n\n    function showErrorMessage(message) {\n      if (message !== undefined && message !== \"\") {\n        var div = document.getElementById(\"message-box-message\");\n        div.innerHTML = message;\n      }\n      document.getElementById(\"message-box\").style.display = \"block\";\n    }\n\n    function hideErrorMessage() {\n      document.getElementById(\"message-box\").style.display = \"none\";\n    }\n\n  <\/script>\n<div id=\"wrapper\" onclick=\"onOverlayClicked()\">\n  <div id=\"mute-btn\" onclick=\"onMuteButtonClicked()\">\n    <svg width=\"100%\" height=\"100%\" viewBox=\"0 0 74 74\" fill=\"none\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\">\n      <g filter=\"url(#filter0_d)\">\n        <circle cx=\"37\" cy=\"37\" r=\"27\" fill=\"white\"\/>\n      <\/g>\n      <path id=\"unmute\" display=\"block\" d=\"M23.5 32.5V41.5H29.5L37 49V25L29.5 32.5H23.5ZM43.75 37C43.75 34.345 42.22 32.065 40 30.955V43.03C42.22 41.935 43.75 39.655 43.75 37ZM40 23.845V26.935C44.335 28.225 47.5 32.245 47.5 37C47.5 41.755 44.335 45.775 40 47.065V50.155C46.015 48.79 50.5 43.42 50.5 37C50.5 30.58 46.015 25.21 40 23.845Z\" fill=\"black\"\/>\n      <path id=\"mute\" display=\"none\" d=\"M43.75 37C43.75 34.345 42.22 32.065 40 30.955V34.27L43.675 37.945C43.72 37.645 43.75 37.33 43.75 37ZM47.5 37C47.5 38.41 47.2 39.73 46.69 40.96L48.955 43.225C49.945 41.365 50.5 39.25 50.5 37C50.5 30.58 46.015 25.21 40 23.845V26.935C44.335 28.225 47.5 32.245 47.5 37ZM25.405 23.5L23.5 25.405L30.595 32.5H23.5V41.5H29.5L37 49V38.905L43.375 45.28C42.37 46.06 41.245 46.675 40 47.05V50.14C42.07 49.675 43.945 48.715 45.535 47.425L48.595 50.5L50.5 48.595L37 35.095L25.405 23.5ZM37 25L33.865 28.135L37 31.27V25Z\" fill=\"black\"\/>\n      <defs>\n        <filter id=\"filter0_d\" x=\"0\" y=\"0\" width=\"74\" height=\"74\" filterUnits=\"userSpaceOnUse\" color-interpolation-filters=\"sRGB\">\n          <feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"\/>\n          <feColorMatrix in=\"SourceAlpha\" type=\"matrix\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"\/>\n          <feOffset\/>\n          <feGaussianBlur stdDeviation=\"5\"\/>\n          <feColorMatrix type=\"matrix\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0\"\/>\n          <feBlend mode=\"normal\" in2=\"BackgroundImageFix\" result=\"effect1_dropShadow\"\/>\n          <feBlend mode=\"normal\" in=\"SourceGraphic\" in2=\"effect1_dropShadow\" result=\"shape\"\/>\n        <\/filter>\n      <\/defs>\n    <\/svg>\n  <\/div>\n  <div id=\"skip-countdown\" onclick=\"dummyClicked()\">Skip<\/div>\n  <div id=\"close-btn\" onclick=\"onCloseButtonClicked()\">\n    <svg width=\"100%\" height=\"100%\" viewBox=\"0 0 74 74\" fill=\"none\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\">\n      <g filter=\"url(#filter0_d)\">\n        <circle cx=\"37\" cy=\"37\" r=\"27\" fill=\"white\"\/>\n      <\/g>\n      <path d=\"M27.1816 27.1817L46.818 46.8181\" stroke=\"black\" stroke-width=\"3\" stroke-linecap=\"round\"\/>\n      <path d=\"M46.8184 27.1817L27.182 46.8181\" stroke=\"black\" stroke-width=\"3\" stroke-linecap=\"round\"\/>\n      <defs>\n        <filter id=\"filter0_d\" x=\"0\" y=\"0\" width=\"74\" height=\"74\" filterUnits=\"userSpaceOnUse\" color-interpolation-filters=\"sRGB\">\n          <feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"\/>\n          <feColorMatrix in=\"SourceAlpha\" type=\"matrix\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"\/>\n          <feOffset\/>\n          <feGaussianBlur stdDeviation=\"5\"\/>\n          <feColorMatrix type=\"matrix\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0\"\/>\n          <feBlend mode=\"normal\" in2=\"BackgroundImageFix\" result=\"effect1_dropShadow\"\/>\n          <feBlend mode=\"normal\" in=\"SourceGraphic\" in2=\"effect1_dropShadow\" result=\"shape\"\/>\n        <\/filter>\n      <\/defs>\n    <\/svg>\n  <\/div>\n  <div id=\"message-box\">\n    <div id=\"message-box-message\">An error occurred.<\/div>\n    <div id=\"message-box-control\">\n      <div class=\"button\" onclick=\"onErrorMessageCloseButtonClicked()\">OK<\/div>\n    <\/div>\n  <\/div>\n<\/div>\n<\/body>\n<\/html>\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlayabilityCheck.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlayabilityCheck.swift",
       "kind": "Array",
       "offset": 7650,
       "length": 22,
       "value": "[\"playable\", \"tracks\"]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlayabilityCheck.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlayabilityCheck.swift",
       "kind": "BooleanLiteral",
       "offset": 12419,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackState.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackState.swift",
       "kind": "BooleanLiteral",
       "offset": 3816,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackState.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackState.swift",
       "kind": "BooleanLiteral",
       "offset": 3856,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackState.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackState.swift",
       "kind": "IntegerLiteral",
       "offset": 3904,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
       "kind": "IntegerLiteral",
       "offset": 216,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
       "kind": "IntegerLiteral",
       "offset": 253,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
       "kind": "IntegerLiteral",
       "offset": 305,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
       "kind": "BooleanLiteral",
       "offset": 346,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
       "kind": "IntegerLiteral",
       "offset": 394,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
       "kind": "BooleanLiteral",
       "offset": 428,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
       "kind": "BooleanLiteral",
       "offset": 546,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
       "kind": "BooleanLiteral",
       "offset": 581,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
       "kind": "IntegerLiteral",
       "offset": 626,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoPlaybackTiming.swift",
       "kind": "IntegerLiteral",
       "offset": 656,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoQuartileTracker.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoQuartileTracker.swift",
       "kind": "Array",
       "offset": 706,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoQuartileTracker.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoQuartileTracker.swift",
       "kind": "Array",
       "offset": 811,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/Ad\/Video\/VideoQuartileTracker.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/Ad\/Video\/VideoQuartileTracker.swift",
       "kind": "Array",
       "offset": 913,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/WebViewJS\/WebViewJS.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/WebViewJS\/WebViewJS.swift",
       "kind": "StringLiteral",
       "offset": 104,
       "length": 218,
       "value": "\"var aiqMobileSdk = { sendData: function(d) { try { var s = { data: d, command: 'data' }; if (window.webkit && window.webkit.messageHandlers) { window.webkit.messageHandlers.aiqua.postMessage(s) } } catch (err) {} } }\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/WebViewJS\/WebViewJS.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/WebViewJS\/WebViewJS.swift",
       "kind": "StringLiteral",
       "offset": 357,
       "length": 435,
       "value": "\"document.addEventListener('click',function(e){e.preventDefault();var t=e.target||e.srcElement,a={};if(t.hasAttribute('aiq-deeplink')){var i=t.getAttribute('aiq-deeplink');i&&(a.deeplink=i)}var n=t.hasAttribute('aiq-close'),r=t.hasAttribute('aiq-close-kill');if(a.closePermanent=r,a.close=n,t.hasAttribute('aiq-event-name')){var s=t.getAttribute('aiq-event-name');a.eventName=s}Object.keys(a).length&&aiqMobileSdk.sendData(a)},false);\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.cWCLfO27Et\/ads\/AppierAdsSdk\/WebViewJS\/WebViewJS.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.8FlewfMKHO\/ads\/AppierAdsSdk\/WebViewJS\/WebViewJS.swift",
       "kind": "StringLiteral",
       "offset": 825,
       "length": 251,

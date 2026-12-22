@@ -61,23 +61,22 @@ final class HomeViewController: UITableViewController {
 
     override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         let cell = UITableViewCell(style: .subtitle, reuseIdentifier: nil)
-        var content = cell.defaultContentConfiguration()
         if indexPath.section == 0 {
             let page = pages[indexPath.row]
             let isConfigured = isConfigured(page)
-            content.text = page.title
-            content.secondaryText = isConfigured ? nil : "No ad unit ID in Config.xcconfig"
-            content.textProperties.color = isConfigured ? .label : .secondaryLabel
+            cell.textLabel?.text = page.title
+            cell.detailTextLabel?.text = isConfigured ? nil : "No ad unit ID in Config.xcconfig"
+            cell.textLabel?.textColor = isConfigured ? .label : .secondaryLabel
             cell.accessoryType = isConfigured ? .disclosureIndicator : .none
             cell.selectionStyle = isConfigured ? .default : .none
         } else {
             let row = status[indexPath.row]
-            content.text = row.name
-            content.secondaryText = row.value
-            content.secondaryTextProperties.color = .secondaryLabel
+            cell.textLabel?.text = row.name
+            cell.detailTextLabel?.text = row.value
+            cell.detailTextLabel?.numberOfLines = 0
+            cell.detailTextLabel?.textColor = .secondaryLabel
             cell.selectionStyle = .none
         }
-        cell.contentConfiguration = content
         return cell
     }
 

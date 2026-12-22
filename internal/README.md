@@ -17,6 +17,7 @@ Only committed files are included. Never commit a filled-in `Config.xcconfig`.
 ```
 
 Change the refs and versions at the top of the script, or override them through the environment.
+Build with Xcode 26: Xcode 27 does not support iOS 13, and raises `AppierAds` to iOS 15.
 It needs the sibling checkouts `appier-ads-ios`, `appier-ads-ios-applovin-mediation` and
 `ads-aistra-ios`, plus XcodeGen. It writes `Frameworks/` and, for symbolicating crashes,
 `internal/dSYMs/` (git-ignored: keep the copy that matches the package you sent).

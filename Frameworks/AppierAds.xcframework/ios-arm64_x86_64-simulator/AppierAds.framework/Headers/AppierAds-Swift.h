@@ -384,31 +384,36 @@ SWIFT_CLASS("_TtC9AppierAds11APRBannerAd")
 @class APRError;
 /// Receives banner load and interaction callbacks on the main thread.
 /// Keep the delegate alive while the ad is in use; the ad holds it weakly.
+/// The Objective-C names carry the ad format, so one Swift class can be the delegate of several formats.
 SWIFT_PROTOCOL("_TtP9AppierAds19APRBannerAdDelegate_")
 @protocol APRBannerAdDelegate
 /// The request completed without an available creative.
-- (void)onAdNoBid:(APRBannerAd * _Nonnull)bannerAd;
+- (void)onBannerAdNoBid:(APRBannerAd * _Nonnull)bannerAd;
 /// The HTML finished loading. Give the view a nonzero size and attach it to your view hierarchy.
 /// Retain the ad while displaying this view so impression and click callbacks remain available.
 /// After a reload, replace the previous view with this one: from this call on, the previous
 /// view no longer reports impressions or clicks.
-- (void)onAdLoaded:(APRBannerAd * _Nonnull)bannerAd banner:(UIView * _Nonnull)banner;
+- (void)onBannerAdLoaded:(APRBannerAd * _Nonnull)bannerAd banner:(UIView * _Nonnull)banner;
 /// Loading failed, including missing zone extras, network errors, and HTML rendering failures.
 /// When a reload fails, the banner already on screen stays valid and keeps reporting.
-- (void)onAdLoadedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
+/// Also called with a WebView error when the system ends the web content of the banner on
+/// screen: the view is blank, so remove it and call <code>load()</code> again. If that happens during a
+/// reload, this call comes after the reload’s own result, and only when no new banner loaded.
+- (void)onBannerAdLoadedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
 /// The loaded view first became partly visible in an active app, once per creative.
 /// This reports local visibility, not confirmation that an impression beacon was delivered.
-- (void)onAdImpressionRecorded:(APRBannerAd * _Nonnull)bannerAd;
+- (void)onBannerAdImpressionRecorded:(APRBannerAd * _Nonnull)bannerAd;
 @optional
 /// Reserved; the current banner implementation does not invoke this callback.
-- (void)onAdImpressionRecordedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
+- (void)onBannerAdImpressionRecordedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
 @required
-/// A link was tapped in the loaded creative, before the SDK attempts to open its destination.
+/// The loaded creative opened a destination (a link, <code>window.open</code>, or a script navigation such
+/// as <code>location.href</code>), before the SDK attempts to open it.
 /// This does not confirm that the destination opened or that a click beacon was delivered.
-- (void)onAdClickedRecorded:(APRBannerAd * _Nonnull)bannerAd;
+- (void)onBannerAdClickedRecorded:(APRBannerAd * _Nonnull)bannerAd;
 @optional
 /// Reserved; the current banner implementation does not invoke this callback.
-- (void)onAdClickedRecordedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
+- (void)onBannerAdClickedRecordedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
 @end
 
 typedef SWIFT_ENUM(NSInteger, APRBrowserAgent, open) {
@@ -462,80 +467,41 @@ SWIFT_CLASS("_TtC9AppierAds17APRInterstitialAd")
 /// Creates an interstitial for the supplied ad unit. The identifier does not replace the required zone extras.
 - (nonnull instancetype)initWithAdUnitId:(id <APRAdUnitIdentifier> _Nonnull)adUnitId OBJC_DESIGNATED_INITIALIZER;
 /// Loads one creative using the current extras. May be called from any thread.
+/// A missing <code>.zoneId</code> produces <code>onAdLoadedFailed</code> with a zone ID error without a network request.
 /// Reports <code>onAdLoaded</code>, <code>onAdNoBid</code> or <code>onAdLoadedFailed</code> once on the main thread.
 /// A later call discards an earlier creative that was not shown and ignores earlier results.
 - (void)load;
 /// Presents the loaded ad full screen from <code>viewController</code>. May be called from any thread;
 /// it presents on the main thread.
 /// Does nothing before <code>onAdLoaded</code>. Each load can be shown once; a show that cannot present
-/// (the controller is not in a window or is already presenting, or this ad’s previous creative is
-/// still on screen) reports <code>onAdShownFailed</code>.
+/// (the controller is not in a window, is already presenting or is being dismissed, or this ad’s
+/// previous creative is still on screen) reports <code>onAdShownFailed</code>.
 - (void)showFrom:(UIViewController * _Nonnull)viewController;
 @end
 
 /// Receives interstitial load and presentation callbacks on the main thread.
 /// Keep the delegate alive while the ad is in use; the ad holds it weakly.
+/// The Objective-C names carry the ad format, so one Swift class can be the delegate of several formats.
 SWIFT_PROTOCOL("_TtP9AppierAds25APRInterstitialAdDelegate_")
 @protocol APRInterstitialAdDelegate
 /// The request completed without an available creative.
-- (void)onAdNoBid:(APRInterstitialAd * _Nonnull)interstitialAd;
+- (void)onInterstitialAdNoBid:(APRInterstitialAd * _Nonnull)interstitialAd;
 /// The creative arrived and can be shown with <code>show(from:)</code>. Its HTML keeps loading in the background.
-- (void)onAdLoaded:(APRInterstitialAd * _Nonnull)interstitialAd;
+- (void)onInterstitialAdLoaded:(APRInterstitialAd * _Nonnull)interstitialAd;
 /// The request failed.
-- (void)onAdLoadedFailed:(APRInterstitialAd * _Nonnull)interstitialAd error:(APRError * _Nonnull)error;
+- (void)onInterstitialAdLoadedFailed:(APRInterstitialAd * _Nonnull)interstitialAd error:(APRError * _Nonnull)error;
 /// The ad is on screen and its HTML has finished loading, once per <code>show(from:)</code>.
-- (void)onAdShown:(APRInterstitialAd * _Nonnull)interstitialAd;
+/// If the ad leaves the screen before its HTML has a result, only <code>onAdDismiss</code> is reported.
+- (void)onInterstitialAdShown:(APRInterstitialAd * _Nonnull)interstitialAd;
 /// The ad could not be presented, or its HTML failed to load, once per <code>show(from:)</code>.
 /// When the HTML failed, the ad stays on screen until the user closes it.
-- (void)onAdShownFailed:(APRInterstitialAd * _Nonnull)interstitialAd;
-/// The user closed the ad and its dismissal finished.
-- (void)onAdDismiss:(APRInterstitialAd * _Nonnull)interstitialAd;
-/// The user tapped a link in the shown ad, before the SDK opens its destination.
-- (void)onAdClickedRecorded:(APRInterstitialAd * _Nonnull)interstitialAd;
-@end
-
-@protocol APRInterstitialVideoAdDelegate;
-/// Loads a full-screen interstitial video and presents it.
-/// Before loading, put your Appier zone ID in <code>APRAdExtras</code> with <code>.zoneId</code> and call <code>set(extras:)</code>.
-/// Retain this ad and its delegate until the ad is dismissed.
-SWIFT_CLASS("_TtC9AppierAds22APRInterstitialVideoAd")
-@interface APRInterstitialVideoAd : AppierBaseAd
-/// The recipient of main-thread callbacks. Retain it separately because this reference is weak.
-@property (nonatomic, weak) id <APRInterstitialVideoAdDelegate> _Nullable delegate;
-/// Creates an interstitial video for the supplied ad unit. The identifier does not replace the required zone extras.
-- (nonnull instancetype)initWithAdUnitId:(id <APRAdUnitIdentifier> _Nonnull)adUnitId OBJC_DESIGNATED_INITIALIZER;
-/// Loads one creative using the current extras. May be called from any thread.
-/// Reports <code>onAdLoaded</code>, <code>onAdNoBid</code> or <code>onAdLoadedFailed</code> once on the main thread.
-/// A later call discards an earlier creative that was not shown and ignores earlier results.
-- (void)load;
-/// Presents the loaded ad full screen from <code>viewController</code>. Call on the main thread.
-/// Does nothing before <code>onAdLoaded</code>. Each load can be shown once; a show that cannot present
-/// (the controller is not in a window or is already presenting, or this ad’s previous creative is
-/// still on screen) reports <code>onAdShownFailed</code>.
-- (void)showFrom:(UIViewController * _Nonnull)viewController;
-@end
-
-/// Receives interstitial video load and presentation callbacks on the main thread.
-/// Keep the delegate alive while the ad is in use; the ad holds it weakly.
-SWIFT_PROTOCOL("_TtP9AppierAds30APRInterstitialVideoAdDelegate_")
-@protocol APRInterstitialVideoAdDelegate
-/// The request completed without an available creative.
-- (void)onAdNoBid:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
-/// The video passed its playability check and the overlay is ready; call <code>show(from:)</code>.
-- (void)onAdLoaded:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
-/// The request failed, or its video cannot be played.
-- (void)onAdLoadedFailed:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd error:(APRError * _Nonnull)error;
-/// The ad is on screen and its video’s first frame is playing, once per <code>show(from:)</code>.
-- (void)onAdShown:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
-/// The ad could not be presented, or its video failed before the first frame, once per <code>show(from:)</code>.
-/// When the video failed, the ad stays on screen with an error message until the user closes it.
-- (void)onAdShownFailed:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
-/// The user closed the ad and its dismissal finished.
-- (void)onAdDismiss:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
-/// The user tapped the video or its end card, before the SDK opens the destination.
-- (void)onAdClickedRecorded:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
-/// The video played to its end.
-- (void)onAdVideoComplete:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
+- (void)onInterstitialAdShownFailed:(APRInterstitialAd * _Nonnull)interstitialAd;
+/// The ad left the screen, because the user closed it or the app dismissed it, and the dismissal finished.
+/// Reported once per ad that was on screen.
+- (void)onInterstitialAdDismiss:(APRInterstitialAd * _Nonnull)interstitialAd;
+/// The shown creative opened a destination (a link, <code>window.open</code>, or a script navigation such
+/// as <code>location.href</code>), before the SDK attempts to open it.
+- (void)onInterstitialAdClickedRecorded:(APRInterstitialAd * _Nonnull)interstitialAd;
 @end
 
 SWIFT_CLASS("_TtC9AppierAds9APRLogger")
@@ -1080,31 +1046,36 @@ SWIFT_CLASS("_TtC9AppierAds11APRBannerAd")
 @class APRError;
 /// Receives banner load and interaction callbacks on the main thread.
 /// Keep the delegate alive while the ad is in use; the ad holds it weakly.
+/// The Objective-C names carry the ad format, so one Swift class can be the delegate of several formats.
 SWIFT_PROTOCOL("_TtP9AppierAds19APRBannerAdDelegate_")
 @protocol APRBannerAdDelegate
 /// The request completed without an available creative.
-- (void)onAdNoBid:(APRBannerAd * _Nonnull)bannerAd;
+- (void)onBannerAdNoBid:(APRBannerAd * _Nonnull)bannerAd;
 /// The HTML finished loading. Give the view a nonzero size and attach it to your view hierarchy.
 /// Retain the ad while displaying this view so impression and click callbacks remain available.
 /// After a reload, replace the previous view with this one: from this call on, the previous
 /// view no longer reports impressions or clicks.
-- (void)onAdLoaded:(APRBannerAd * _Nonnull)bannerAd banner:(UIView * _Nonnull)banner;
+- (void)onBannerAdLoaded:(APRBannerAd * _Nonnull)bannerAd banner:(UIView * _Nonnull)banner;
 /// Loading failed, including missing zone extras, network errors, and HTML rendering failures.
 /// When a reload fails, the banner already on screen stays valid and keeps reporting.
-- (void)onAdLoadedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
+/// Also called with a WebView error when the system ends the web content of the banner on
+/// screen: the view is blank, so remove it and call <code>load()</code> again. If that happens during a
+/// reload, this call comes after the reload’s own result, and only when no new banner loaded.
+- (void)onBannerAdLoadedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
 /// The loaded view first became partly visible in an active app, once per creative.
 /// This reports local visibility, not confirmation that an impression beacon was delivered.
-- (void)onAdImpressionRecorded:(APRBannerAd * _Nonnull)bannerAd;
+- (void)onBannerAdImpressionRecorded:(APRBannerAd * _Nonnull)bannerAd;
 @optional
 /// Reserved; the current banner implementation does not invoke this callback.
-- (void)onAdImpressionRecordedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
+- (void)onBannerAdImpressionRecordedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
 @required
-/// A link was tapped in the loaded creative, before the SDK attempts to open its destination.
+/// The loaded creative opened a destination (a link, <code>window.open</code>, or a script navigation such
+/// as <code>location.href</code>), before the SDK attempts to open it.
 /// This does not confirm that the destination opened or that a click beacon was delivered.
-- (void)onAdClickedRecorded:(APRBannerAd * _Nonnull)bannerAd;
+- (void)onBannerAdClickedRecorded:(APRBannerAd * _Nonnull)bannerAd;
 @optional
 /// Reserved; the current banner implementation does not invoke this callback.
-- (void)onAdClickedRecordedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
+- (void)onBannerAdClickedRecordedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
 @end
 
 typedef SWIFT_ENUM(NSInteger, APRBrowserAgent, open) {
@@ -1158,80 +1129,41 @@ SWIFT_CLASS("_TtC9AppierAds17APRInterstitialAd")
 /// Creates an interstitial for the supplied ad unit. The identifier does not replace the required zone extras.
 - (nonnull instancetype)initWithAdUnitId:(id <APRAdUnitIdentifier> _Nonnull)adUnitId OBJC_DESIGNATED_INITIALIZER;
 /// Loads one creative using the current extras. May be called from any thread.
+/// A missing <code>.zoneId</code> produces <code>onAdLoadedFailed</code> with a zone ID error without a network request.
 /// Reports <code>onAdLoaded</code>, <code>onAdNoBid</code> or <code>onAdLoadedFailed</code> once on the main thread.
 /// A later call discards an earlier creative that was not shown and ignores earlier results.
 - (void)load;
 /// Presents the loaded ad full screen from <code>viewController</code>. May be called from any thread;
 /// it presents on the main thread.
 /// Does nothing before <code>onAdLoaded</code>. Each load can be shown once; a show that cannot present
-/// (the controller is not in a window or is already presenting, or this ad’s previous creative is
-/// still on screen) reports <code>onAdShownFailed</code>.
+/// (the controller is not in a window, is already presenting or is being dismissed, or this ad’s
+/// previous creative is still on screen) reports <code>onAdShownFailed</code>.
 - (void)showFrom:(UIViewController * _Nonnull)viewController;
 @end
 
 /// Receives interstitial load and presentation callbacks on the main thread.
 /// Keep the delegate alive while the ad is in use; the ad holds it weakly.
+/// The Objective-C names carry the ad format, so one Swift class can be the delegate of several formats.
 SWIFT_PROTOCOL("_TtP9AppierAds25APRInterstitialAdDelegate_")
 @protocol APRInterstitialAdDelegate
 /// The request completed without an available creative.
-- (void)onAdNoBid:(APRInterstitialAd * _Nonnull)interstitialAd;
+- (void)onInterstitialAdNoBid:(APRInterstitialAd * _Nonnull)interstitialAd;
 /// The creative arrived and can be shown with <code>show(from:)</code>. Its HTML keeps loading in the background.
-- (void)onAdLoaded:(APRInterstitialAd * _Nonnull)interstitialAd;
+- (void)onInterstitialAdLoaded:(APRInterstitialAd * _Nonnull)interstitialAd;
 /// The request failed.
-- (void)onAdLoadedFailed:(APRInterstitialAd * _Nonnull)interstitialAd error:(APRError * _Nonnull)error;
+- (void)onInterstitialAdLoadedFailed:(APRInterstitialAd * _Nonnull)interstitialAd error:(APRError * _Nonnull)error;
 /// The ad is on screen and its HTML has finished loading, once per <code>show(from:)</code>.
-- (void)onAdShown:(APRInterstitialAd * _Nonnull)interstitialAd;
+/// If the ad leaves the screen before its HTML has a result, only <code>onAdDismiss</code> is reported.
+- (void)onInterstitialAdShown:(APRInterstitialAd * _Nonnull)interstitialAd;
 /// The ad could not be presented, or its HTML failed to load, once per <code>show(from:)</code>.
 /// When the HTML failed, the ad stays on screen until the user closes it.
-- (void)onAdShownFailed:(APRInterstitialAd * _Nonnull)interstitialAd;
-/// The user closed the ad and its dismissal finished.
-- (void)onAdDismiss:(APRInterstitialAd * _Nonnull)interstitialAd;
-/// The user tapped a link in the shown ad, before the SDK opens its destination.
-- (void)onAdClickedRecorded:(APRInterstitialAd * _Nonnull)interstitialAd;
-@end
-
-@protocol APRInterstitialVideoAdDelegate;
-/// Loads a full-screen interstitial video and presents it.
-/// Before loading, put your Appier zone ID in <code>APRAdExtras</code> with <code>.zoneId</code> and call <code>set(extras:)</code>.
-/// Retain this ad and its delegate until the ad is dismissed.
-SWIFT_CLASS("_TtC9AppierAds22APRInterstitialVideoAd")
-@interface APRInterstitialVideoAd : AppierBaseAd
-/// The recipient of main-thread callbacks. Retain it separately because this reference is weak.
-@property (nonatomic, weak) id <APRInterstitialVideoAdDelegate> _Nullable delegate;
-/// Creates an interstitial video for the supplied ad unit. The identifier does not replace the required zone extras.
-- (nonnull instancetype)initWithAdUnitId:(id <APRAdUnitIdentifier> _Nonnull)adUnitId OBJC_DESIGNATED_INITIALIZER;
-/// Loads one creative using the current extras. May be called from any thread.
-/// Reports <code>onAdLoaded</code>, <code>onAdNoBid</code> or <code>onAdLoadedFailed</code> once on the main thread.
-/// A later call discards an earlier creative that was not shown and ignores earlier results.
-- (void)load;
-/// Presents the loaded ad full screen from <code>viewController</code>. Call on the main thread.
-/// Does nothing before <code>onAdLoaded</code>. Each load can be shown once; a show that cannot present
-/// (the controller is not in a window or is already presenting, or this ad’s previous creative is
-/// still on screen) reports <code>onAdShownFailed</code>.
-- (void)showFrom:(UIViewController * _Nonnull)viewController;
-@end
-
-/// Receives interstitial video load and presentation callbacks on the main thread.
-/// Keep the delegate alive while the ad is in use; the ad holds it weakly.
-SWIFT_PROTOCOL("_TtP9AppierAds30APRInterstitialVideoAdDelegate_")
-@protocol APRInterstitialVideoAdDelegate
-/// The request completed without an available creative.
-- (void)onAdNoBid:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
-/// The video passed its playability check and the overlay is ready; call <code>show(from:)</code>.
-- (void)onAdLoaded:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
-/// The request failed, or its video cannot be played.
-- (void)onAdLoadedFailed:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd error:(APRError * _Nonnull)error;
-/// The ad is on screen and its video’s first frame is playing, once per <code>show(from:)</code>.
-- (void)onAdShown:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
-/// The ad could not be presented, or its video failed before the first frame, once per <code>show(from:)</code>.
-/// When the video failed, the ad stays on screen with an error message until the user closes it.
-- (void)onAdShownFailed:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
-/// The user closed the ad and its dismissal finished.
-- (void)onAdDismiss:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
-/// The user tapped the video or its end card, before the SDK opens the destination.
-- (void)onAdClickedRecorded:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
-/// The video played to its end.
-- (void)onAdVideoComplete:(APRInterstitialVideoAd * _Nonnull)interstitialVideoAd;
+- (void)onInterstitialAdShownFailed:(APRInterstitialAd * _Nonnull)interstitialAd;
+/// The ad left the screen, because the user closed it or the app dismissed it, and the dismissal finished.
+/// Reported once per ad that was on screen.
+- (void)onInterstitialAdDismiss:(APRInterstitialAd * _Nonnull)interstitialAd;
+/// The shown creative opened a destination (a link, <code>window.open</code>, or a script navigation such
+/// as <code>location.href</code>), before the SDK attempts to open it.
+- (void)onInterstitialAdClickedRecorded:(APRInterstitialAd * _Nonnull)interstitialAd;
 @end
 
 SWIFT_CLASS("_TtC9AppierAds9APRLogger")

@@ -46,13 +46,13 @@ import os
   @objc deinit
 }
 @objc public protocol APRBannerAdDelegate {
-  @objc func onAdNoBid(_ bannerAd: AppierAds.APRBannerAd)
-  @objc func onAdLoaded(_ bannerAd: AppierAds.APRBannerAd, banner: UIKit.UIView)
-  @objc func onAdLoadedFailed(_ bannerAd: AppierAds.APRBannerAd, error: AppierAds.APRError)
-  @objc func onAdImpressionRecorded(_ bannerAd: AppierAds.APRBannerAd)
-  @objc optional func onAdImpressionRecordedFailed(_ bannerAd: AppierAds.APRBannerAd, error: AppierAds.APRError)
-  @objc func onAdClickedRecorded(_ bannerAd: AppierAds.APRBannerAd)
-  @objc optional func onAdClickedRecordedFailed(_ bannerAd: AppierAds.APRBannerAd, error: AppierAds.APRError)
+  @objc(onBannerAdNoBid:) func onAdNoBid(_ bannerAd: AppierAds.APRBannerAd)
+  @objc(onBannerAdLoaded:banner:) func onAdLoaded(_ bannerAd: AppierAds.APRBannerAd, banner: UIKit.UIView)
+  @objc(onBannerAdLoadedFailed:error:) func onAdLoadedFailed(_ bannerAd: AppierAds.APRBannerAd, error: AppierAds.APRError)
+  @objc(onBannerAdImpressionRecorded:) func onAdImpressionRecorded(_ bannerAd: AppierAds.APRBannerAd)
+  @objc(onBannerAdImpressionRecordedFailed:error:) optional func onAdImpressionRecordedFailed(_ bannerAd: AppierAds.APRBannerAd, error: AppierAds.APRError)
+  @objc(onBannerAdClickedRecorded:) func onAdClickedRecorded(_ bannerAd: AppierAds.APRBannerAd)
+  @objc(onBannerAdClickedRecordedFailed:error:) optional func onAdClickedRecordedFailed(_ bannerAd: AppierAds.APRBannerAd, error: AppierAds.APRError)
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class APRBannerAd : AppierAds.AppierBaseAd {
   @objc weak final public var delegate: (any AppierAds.APRBannerAdDelegate)?
@@ -116,33 +116,16 @@ import os
   }
 }
 @objc public protocol APRInterstitialAdDelegate {
-  @objc func onAdNoBid(_ interstitialAd: AppierAds.APRInterstitialAd)
-  @objc func onAdLoaded(_ interstitialAd: AppierAds.APRInterstitialAd)
-  @objc func onAdLoadedFailed(_ interstitialAd: AppierAds.APRInterstitialAd, error: AppierAds.APRError)
-  @objc func onAdShown(_ interstitialAd: AppierAds.APRInterstitialAd)
-  @objc func onAdShownFailed(_ interstitialAd: AppierAds.APRInterstitialAd)
-  @objc func onAdDismiss(_ interstitialAd: AppierAds.APRInterstitialAd)
-  @objc func onAdClickedRecorded(_ interstitialAd: AppierAds.APRInterstitialAd)
+  @objc(onInterstitialAdNoBid:) func onAdNoBid(_ interstitialAd: AppierAds.APRInterstitialAd)
+  @objc(onInterstitialAdLoaded:) func onAdLoaded(_ interstitialAd: AppierAds.APRInterstitialAd)
+  @objc(onInterstitialAdLoadedFailed:error:) func onAdLoadedFailed(_ interstitialAd: AppierAds.APRInterstitialAd, error: AppierAds.APRError)
+  @objc(onInterstitialAdShown:) func onAdShown(_ interstitialAd: AppierAds.APRInterstitialAd)
+  @objc(onInterstitialAdShownFailed:) func onAdShownFailed(_ interstitialAd: AppierAds.APRInterstitialAd)
+  @objc(onInterstitialAdDismiss:) func onAdDismiss(_ interstitialAd: AppierAds.APRInterstitialAd)
+  @objc(onInterstitialAdClickedRecorded:) func onAdClickedRecorded(_ interstitialAd: AppierAds.APRInterstitialAd)
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class APRInterstitialAd : AppierAds.AppierBaseAd {
   @objc weak final public var delegate: (any AppierAds.APRInterstitialAdDelegate)?
-  @objc public init(adUnitId: any AppierAds.APRAdUnitIdentifier)
-  @objc final public func load()
-  @objc final public func show(from viewController: UIKit.UIViewController)
-  @objc deinit
-}
-@objc public protocol APRInterstitialVideoAdDelegate {
-  @objc func onAdNoBid(_ interstitialVideoAd: AppierAds.APRInterstitialVideoAd)
-  @objc func onAdLoaded(_ interstitialVideoAd: AppierAds.APRInterstitialVideoAd)
-  @objc func onAdLoadedFailed(_ interstitialVideoAd: AppierAds.APRInterstitialVideoAd, error: AppierAds.APRError)
-  @objc func onAdShown(_ interstitialVideoAd: AppierAds.APRInterstitialVideoAd)
-  @objc func onAdShownFailed(_ interstitialVideoAd: AppierAds.APRInterstitialVideoAd)
-  @objc func onAdDismiss(_ interstitialVideoAd: AppierAds.APRInterstitialVideoAd)
-  @objc func onAdClickedRecorded(_ interstitialVideoAd: AppierAds.APRInterstitialVideoAd)
-  @objc func onAdVideoComplete(_ interstitialVideoAd: AppierAds.APRInterstitialVideoAd)
-}
-@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class APRInterstitialVideoAd : AppierAds.AppierBaseAd {
-  @objc weak final public var delegate: (any AppierAds.APRInterstitialVideoAdDelegate)?
   @objc public init(adUnitId: any AppierAds.APRAdUnitIdentifier)
   @objc final public func load()
   @objc final public func show(from viewController: UIKit.UIViewController)

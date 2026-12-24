@@ -8,9 +8,9 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 ADS_ROOT="$(dirname "$ROOT")"
 ADS_REPO="${ADS_REPO:-$ADS_ROOT/appier-ads-ios}"
-ADS_REF="${ADS_REF:-cddb4f9}"                 # Johnson/MT-9861-v1-ads: public banner and interstitial API
+ADS_REF="${ADS_REF:-c264363}"                 # Johnson/MT-9862-banner-standalone: public banner and interstitial API
 ADAPTER_REPO="${ADAPTER_REPO:-$ADS_ROOT/appier-ads-ios-applovin-mediation}"
-ADAPTER_REF="${ADAPTER_REF:-bea20c2}"         # Johnson/MT-10092-applovin-13-7-1
+ADAPTER_REF="${ADAPTER_REF:-be41301}"         # Johnson/MT-10092-applovin-13-7-1
 AISTRA_REPO="${AISTRA_REPO:-$ADS_ROOT/ads-aistra-ios}"
 AISTRA_REF="${AISTRA_REF:-2.1.1}"             # the exact version appier-ads-ios pins
 APPLOVIN_VERSION="${APPLOVIN_VERSION:-13.7.1}"

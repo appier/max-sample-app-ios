@@ -7,6 +7,8 @@ NS_ASSUME_NONNULL_BEGIN
 /// `APRNativeAd` is a final Swift class; this seam lets tests observe the impression and click
 /// calls that would otherwise be lost silently. In production the conforming object is always
 /// the `APRNativeAd` the adapter loaded.
+/// It has no video members: AppLovin MAX does not support native video, so an ad with a video is
+/// shown with its main image.
 @protocol APRMaxNativeAdTracking <NSObject>
 @property (nonatomic, readonly, copy, nullable) NSString *title;
 @property (nonatomic, readonly, copy, nullable) NSString *mainText;
@@ -14,14 +16,10 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, readonly, strong, nullable) UIImage *iconImage;
 @property (nonatomic, readonly, strong, nullable) UIImage *mainImage;
 @property (nonatomic, readonly, strong, nullable) UIImage *privacyInformationImage;
-@property (nonatomic, readonly) BOOL hasVideoContent;
-@property (nonatomic, readonly) CGFloat mediationVideoAspectRatio;
-- (nullable UIView *)makeVideoAdView;
 - (void)recordImpression;
 - (void)clickAdViewWithSender:(nullable id)sender;
 - (void)clickPrivacyInformationViewWithSender:(nullable id)sender;
 - (void)untrackAdView;
-- (void)teardownVideoAdView;
 @end
 
 /// `UIGestureRecognizer.name` of every tap recognizer the MAX native ad installs, so it can be told

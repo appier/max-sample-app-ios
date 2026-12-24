@@ -13,6 +13,7 @@
 		3F53290A78ECAD3111422237 /* NativeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5024C8B8F728AE846D25BB46 /* NativeViewController.swift */; };
 		478D6F43456ABCF8520C9864 /* ConfigurationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAD082F67939EF11AA2AFB0 /* ConfigurationTests.swift */; };
 		4B36F8B50E80995C0C8931EF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 452A43016C9DB369E8D7F215 /* AppDelegate.swift */; };
+		4EF93764E2CEEE6C1D94901C /* InterstitialTestViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 727729A16B2AD38F99988026 /* InterstitialTestViewController.swift */; };
 		52629D425635EEFDC2AA0D12 /* MAXService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95D4B46D2EDF186A7AAFC58A /* MAXService.swift */; };
 		5C6E934A795B7A3043DE5DA0 /* AppierAds.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 805CBC68B2F2ED390FA820C3 /* AppierAds.xcframework */; };
 		601BBF6B216D61AFFB470452 /* EventLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = E19E024F38727575A2793028 /* EventLog.swift */; };
@@ -69,6 +70,7 @@
 		5024C8B8F728AE846D25BB46 /* NativeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeViewController.swift; sourceTree = "<group>"; };
 		5F6ABEA5DD0F27CA4574A378 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
 		605DE439FA8BEF95701AAD32 /* WaterfallSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterfallSummary.swift; sourceTree = "<group>"; };
+		727729A16B2AD38F99988026 /* InterstitialTestViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterstitialTestViewController.swift; sourceTree = "<group>"; };
 		805CBC68B2F2ED390FA820C3 /* AppierAds.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = AppierAds.xcframework; path = Frameworks/AppierAds.xcframework; sourceTree = "<group>"; };
 		8C31AD0F7B8400DD7ECEAE03 /* AdPageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdPageViewController.swift; sourceTree = "<group>"; };
 		8FEBC942A899B1F923C2CDED /* WaterfallSummary+MAX.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WaterfallSummary+MAX.swift"; sourceTree = "<group>"; };
@@ -136,6 +138,7 @@
 				32CF0F2F53FE33FDC3093895 /* BannerViewController.swift */,
 				E19E024F38727575A2793028 /* EventLog.swift */,
 				5F6ABEA5DD0F27CA4574A378 /* HomeViewController.swift */,
+				727729A16B2AD38F99988026 /* InterstitialTestViewController.swift */,
 				DE5E37FF5E7E3BCA0577DC4E /* InterstitialViewController.swift */,
 				95D4B46D2EDF186A7AAFC58A /* MAXService.swift */,
 				5024C8B8F728AE846D25BB46 /* NativeViewController.swift */,
@@ -290,6 +293,7 @@
 				29AFE138CE1E73059337DD9F /* BannerViewController.swift in Sources */,
 				601BBF6B216D61AFFB470452 /* EventLog.swift in Sources */,
 				858CE545B6AB7D4A31ECEFF0 /* HomeViewController.swift in Sources */,
+				4EF93764E2CEEE6C1D94901C /* InterstitialTestViewController.swift in Sources */,
 				F640A04DA8E005BDAFAB15A9 /* InterstitialViewController.swift in Sources */,
 				52629D425635EEFDC2AA0D12 /* MAXService.swift in Sources */,
 				3F53290A78ECAD3111422237 /* NativeViewController.swift in Sources */,

@@ -36,6 +36,8 @@
 	<string>$(MAX_NATIVE_AD_UNIT_ID)</string>
 	<key>MAX_INTERSTITIAL_AD_UNIT_ID</key>
 	<string>$(MAX_INTERSTITIAL_AD_UNIT_ID)</string>
+	<key>APPIER_TEST_INTERSTITIAL_ZONE_ID</key>
+	<string>$(APPIER_TEST_INTERSTITIAL_ZONE_ID)</string>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>NSAllowsArbitraryLoads</key>

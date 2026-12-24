@@ -15,6 +15,16 @@ final class ConfigurationTests: XCTestCase {
         XCTAssertNil(config.adUnitID(for: .native))
     }
 
+    func testReadsTestInterstitialZone() {
+        XCTAssertEqual(AppConfiguration(info: ["APPIER_TEST_INTERSTITIAL_ZONE_ID": "6242"]).testInterstitialZoneID, "6242")
+        XCTAssertNil(AppConfiguration(info: ["APPIER_TEST_INTERSTITIAL_ZONE_ID": ""]).testInterstitialZoneID)
+    }
+
+    func testBundledConfigurationHasATestInterstitialZone() {
+        // The test host is the app, so this covers Config.xcconfig and Info.plist too.
+        XCTAssertNotNil(AppConfiguration.current.testInterstitialZoneID)
+    }
+
     func testStripsQuotesAndSpacesPastedAroundAValue() {
         let config = AppConfiguration(info: ["MAX_SDK_KEY": " \"key-123456\" ", "MAX_NATIVE_AD_UNIT_ID": "\"\""])
         XCTAssertEqual(config.sdkKey, "key-123456")

@@ -62,6 +62,9 @@ called, then the result for Appier:
 | `Appier: not in this ad unit's waterfall, …` | Appier is not enabled on the ad unit, or the change has not applied yet |
 | `Appier: MAX returned no networks, …` | The SDK key, ad unit ID or bundle ID is wrong, or the ad unit is new and not live yet |
 
+**Interstitial test (without MAX)** loads an Appier test interstitial directly, so it works with no MAX
+key or ad unit. If it shows an ad but the Interstitial page does not, check the MAX dashboard.
+
 ## Your key and IDs
 
 The app never shows or logs the SDK key, and shows only the last 4 characters of ad unit IDs. Both

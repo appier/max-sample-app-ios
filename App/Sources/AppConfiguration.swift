@@ -12,6 +12,8 @@ struct AppConfiguration {
     static let current = AppConfiguration(info: Bundle.main.infoDictionary ?? [:])
 
     let sdkKey: String?
+    /// Loaded without MAX by the Interstitial test page.
+    let testInterstitialZoneID: String?
     private let adUnitIDs: [AdSlot: String]
 
     init(info: [String: Any]) {
@@ -21,6 +23,7 @@ struct AppConfiguration {
             return text.isEmpty ? nil : text
         }
         sdkKey = value("MAX_SDK_KEY")
+        testInterstitialZoneID = value("APPIER_TEST_INTERSTITIAL_ZONE_ID")
         adUnitIDs = Dictionary(uniqueKeysWithValues: AdSlot.allCases.compactMap { slot in
             value(slot.rawValue).map { (slot, $0) }
         })

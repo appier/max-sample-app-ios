@@ -3,14 +3,18 @@ import UIKit
 final class HomeViewController: UITableViewController {
     private struct Page {
         let title: String
-        let slots: [AdSlot]
+        /// What to fill in when the page cannot be used, or nil when it can.
+        let missing: String?
         let make: () -> UIViewController
     }
 
     private let pages = [
-        Page(title: "Banner & MREC", slots: [.banner, .mrec], make: { BannerViewController(title: "Banner & MREC") }),
-        Page(title: "Native", slots: [.native], make: { NativeViewController(title: "Native") }),
-        Page(title: "Interstitial", slots: [.interstitial], make: { InterstitialViewController(title: "Interstitial") })
+        Page(title: "Banner & MREC", missing: HomeViewController.missingAdUnit([.banner, .mrec]), make: { BannerViewController(title: "Banner & MREC") }),
+        Page(title: "Native", missing: HomeViewController.missingAdUnit([.native]), make: { NativeViewController(title: "Native") }),
+        Page(title: "Interstitial", missing: HomeViewController.missingAdUnit([.interstitial]), make: { InterstitialViewController(title: "Interstitial") }),
+        Page(title: "Interstitial test (without MAX)",
+             missing: AppConfiguration.current.testInterstitialZoneID == nil ? "No test zone ID in Config.xcconfig" : nil,
+             make: { InterstitialTestViewController(title: "Interstitial test") })
     ]
     private var status: [(name: String, value: String)] = []
 
@@ -61,34 +65,33 @@ final class HomeViewController: UITableViewController {
 
     override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         let cell = UITableViewCell(style: .subtitle, reuseIdentifier: nil)
-        var content = cell.defaultContentConfiguration()
         if indexPath.section == 0 {
             let page = pages[indexPath.row]
-            let isConfigured = isConfigured(page)
-            content.text = page.title
-            content.secondaryText = isConfigured ? nil : "No ad unit ID in Config.xcconfig"
-            content.textProperties.color = isConfigured ? .label : .secondaryLabel
+            let isConfigured = page.missing == nil
+            cell.textLabel?.text = page.title
+            cell.detailTextLabel?.text = page.missing
+            cell.textLabel?.textColor = isConfigured ? .label : .secondaryLabel
             cell.accessoryType = isConfigured ? .disclosureIndicator : .none
             cell.selectionStyle = isConfigured ? .default : .none
         } else {
             let row = status[indexPath.row]
-            content.text = row.name
-            content.secondaryText = row.value
-            content.secondaryTextProperties.color = .secondaryLabel
+            cell.textLabel?.text = row.name
+            cell.detailTextLabel?.text = row.value
+            cell.detailTextLabel?.numberOfLines = 0
+            cell.detailTextLabel?.textColor = .secondaryLabel
             cell.selectionStyle = .none
         }
-        cell.contentConfiguration = content
         return cell
     }
 
     override func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
         tableView.deselectRow(at: indexPath, animated: true)
-        guard indexPath.section == 0, isConfigured(pages[indexPath.row]) else { return }
+        guard indexPath.section == 0, pages[indexPath.row].missing == nil else { return }
         navigationController?.pushViewController(pages[indexPath.row].make(), animated: true)
     }
 
-    private func isConfigured(_ page: Page) -> Bool {
-        page.slots.contains { AppConfiguration.current.adUnitID(for: $0) != nil }
+    private static func missingAdUnit(_ slots: [AdSlot]) -> String? {
+        slots.contains { AppConfiguration.current.adUnitID(for: $0) != nil } ? nil : "No ad unit ID in Config.xcconfig"
     }
 
     // Long press a status row to copy it, e.g. the IDFA.

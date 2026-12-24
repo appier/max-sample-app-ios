@@ -5,7 +5,8 @@ send the IPA to Appier. All SDKs are included; there is nothing to install.
 
 ## What you need
 
-- A Mac with Xcode 16 or later (tested with Xcode 27.2)
+- A Mac with Xcode 26 (tested with Xcode 26.3). Xcode 27 also works, but the app it builds needs
+  iOS 15 or later
 - An Apple Developer account
 - A MAX account with Appier set up as a custom network (step 1)
 
@@ -61,6 +62,9 @@ called, then the result for Appier:
 | `Appier: not in this ad unit's waterfall, …` | Appier is not enabled on the ad unit, or the change has not applied yet |
 | `Appier: MAX returned no networks, …` | The SDK key, ad unit ID or bundle ID is wrong, or the ad unit is new and not live yet |
 
+**Interstitial test (without MAX)** loads an Appier test interstitial directly, so it works with no MAX
+key or ad unit. If it shows an ad but the Interstitial page does not, check the MAX dashboard.
+
 ## Your key and IDs
 
 The app never shows or logs the SDK key, and shows only the last 4 characters of ad unit IDs. Both
@@ -70,4 +74,5 @@ for testing keeps your production setup separate.
 
 ## Included SDKs
 
-See [Frameworks/VERSIONS.md](Frameworks/VERSIONS.md). The app needs iOS 15 or later.
+See [Frameworks/VERSIONS.md](Frameworks/VERSIONS.md). The app needs iOS 13 or later when
+built with Xcode 26.

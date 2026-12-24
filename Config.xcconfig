@@ -12,6 +12,9 @@ MAX_MREC_AD_UNIT_ID =
 MAX_NATIVE_AD_UNIT_ID =
 MAX_INTERSTITIAL_AD_UNIT_ID =
 
+// Appier test zone for the "Interstitial test" page, which does not use MAX. Leave as is.
+APPIER_TEST_INTERSTITIAL_ZONE_ID = 6242
+
 // Signing. The bundle ID must be the one your MAX ad units were created for.
 APP_BUNDLE_ID =
 APPLE_TEAM_ID =

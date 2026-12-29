@@ -407,8 +407,9 @@ SWIFT_PROTOCOL("_TtP9AppierAds19APRBannerAdDelegate_")
 /// Reserved; the current banner implementation does not invoke this callback.
 - (void)onBannerAdImpressionRecordedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
 @required
-/// The loaded creative opened a destination (a link, <code>window.open</code>, or a script navigation such
-/// as <code>location.href</code>), before the SDK attempts to open it.
+/// The user tapped the loaded creative and it opened a destination (a link, <code>window.open</code>, or a
+/// script navigation such as <code>location.href</code>), before the SDK attempts to open it.
+/// Not called when the creative opens a destination on its own; the SDK still opens it.
 /// This does not confirm that the destination opened or that a click beacon was delivered.
 - (void)onBannerAdClickedRecorded:(APRBannerAd * _Nonnull)bannerAd;
 @optional
@@ -499,8 +500,9 @@ SWIFT_PROTOCOL("_TtP9AppierAds25APRInterstitialAdDelegate_")
 /// The ad left the screen, because the user closed it or the app dismissed it, and the dismissal finished.
 /// Reported once per ad that was on screen.
 - (void)onInterstitialAdDismiss:(APRInterstitialAd * _Nonnull)interstitialAd;
-/// The shown creative opened a destination (a link, <code>window.open</code>, or a script navigation such
-/// as <code>location.href</code>), before the SDK attempts to open it.
+/// The user tapped the shown creative and it opened a destination (a link, <code>window.open</code>, or a
+/// script navigation such as <code>location.href</code>), before the SDK attempts to open it.
+/// Not called when the creative opens a destination on its own; the SDK still opens it.
 - (void)onInterstitialAdClickedRecorded:(APRInterstitialAd * _Nonnull)interstitialAd;
 @end
 
@@ -1069,8 +1071,9 @@ SWIFT_PROTOCOL("_TtP9AppierAds19APRBannerAdDelegate_")
 /// Reserved; the current banner implementation does not invoke this callback.
 - (void)onBannerAdImpressionRecordedFailed:(APRBannerAd * _Nonnull)bannerAd error:(APRError * _Nonnull)error;
 @required
-/// The loaded creative opened a destination (a link, <code>window.open</code>, or a script navigation such
-/// as <code>location.href</code>), before the SDK attempts to open it.
+/// The user tapped the loaded creative and it opened a destination (a link, <code>window.open</code>, or a
+/// script navigation such as <code>location.href</code>), before the SDK attempts to open it.
+/// Not called when the creative opens a destination on its own; the SDK still opens it.
 /// This does not confirm that the destination opened or that a click beacon was delivered.
 - (void)onBannerAdClickedRecorded:(APRBannerAd * _Nonnull)bannerAd;
 @optional
@@ -1161,8 +1164,9 @@ SWIFT_PROTOCOL("_TtP9AppierAds25APRInterstitialAdDelegate_")
 /// The ad left the screen, because the user closed it or the app dismissed it, and the dismissal finished.
 /// Reported once per ad that was on screen.
 - (void)onInterstitialAdDismiss:(APRInterstitialAd * _Nonnull)interstitialAd;
-/// The shown creative opened a destination (a link, <code>window.open</code>, or a script navigation such
-/// as <code>location.href</code>), before the SDK attempts to open it.
+/// The user tapped the shown creative and it opened a destination (a link, <code>window.open</code>, or a
+/// script navigation such as <code>location.href</code>), before the SDK attempts to open it.
+/// Not called when the creative opens a destination on its own; the SDK still opens it.
 - (void)onInterstitialAdClickedRecorded:(APRInterstitialAd * _Nonnull)interstitialAd;
 @end
 

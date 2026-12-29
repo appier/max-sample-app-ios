@@ -7690,6 +7690,13 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit.UIGestureRecognizerSubclass",
+        "printedName": "UIKit.UIGestureRecognizerSubclass",
+        "declKind": "Import",
+        "moduleName": "AppierAds"
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -9001,1533 +9008,1554 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Network\/APIRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Network\/APIRequest.swift",
       "kind": "Dictionary",
       "offset": 712,
       "length": 66,
       "value": "[(\"Content-Type\", \"application\/json\"), (\"Accept\", \"application\/json\")]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
       "kind": "IntegerLiteral",
-      "offset": 3708,
+      "offset": 3824,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
       "kind": "BooleanLiteral",
-      "offset": 3741,
+      "offset": 3857,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
       "kind": "BooleanLiteral",
-      "offset": 3890,
+      "offset": 4006,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Banner\/Model\/APRBannerAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Banner\/Model\/APRBannerAdModel.swift",
       "kind": "StringLiteral",
       "offset": 286,
       "length": 7,
       "value": "\"skadn\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 984,
+      "offset": 1128,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1017,
+      "offset": 1161,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1063,
+      "offset": 1207,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
       "kind": "IntegerLiteral",
       "offset": 63,
       "length": 6,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
       "kind": "IntegerLiteral",
       "offset": 79,
       "length": 7,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
       "kind": "IntegerLiteral",
       "offset": 96,
       "length": 8,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
       "kind": "IntegerLiteral",
       "offset": 114,
       "length": 13,
       "value": "4"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
       "kind": "IntegerLiteral",
       "offset": 137,
       "length": 7,
       "value": "5"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 200,
       "length": 11,
       "value": "\"No ad bid\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 250,
       "length": 28,
       "value": "\"Invalid or missing zone id\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 319,
       "length": 31,
       "value": "\"Invalid or missing ad unit id\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 390,
       "length": 14,
       "value": "\"Network fail\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 442,
       "length": 33,
       "value": "\"Bad request or error parameters\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 522,
       "length": 17,
       "value": "\"Ad server error\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 578,
       "length": 37,
       "value": "\"The ad contains invalid json format\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 655,
       "length": 50,
       "value": "\"Web view receives error during loading resources\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 751,
       "length": 23,
       "value": "\"Error playing a video\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 816,
       "length": 26,
       "value": "\"Error loading video file\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 885,
       "length": 19,
       "value": "\"Fetch image error\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 944,
       "length": 15,
       "value": "\"Unknown error\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 1003,
       "length": 35,
       "value": "\"Cannot convert data to data model\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRError.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRError.swift",
       "kind": "StringLiteral",
       "offset": 1081,
       "length": 19,
       "value": "\"Request not exist\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 81,
       "length": 11,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 102,
       "length": 13,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 125,
       "length": 12,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 147,
       "length": 10,
       "value": "4"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 167,
       "length": 19,
       "value": "5"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 196,
       "length": 11,
       "value": "6"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 217,
       "length": 12,
       "value": "7"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 239,
       "length": 18,
       "value": "8"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 267,
       "length": 14,
       "value": "9"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 291,
       "length": 15,
       "value": "10"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 316,
       "length": 12,
       "value": "11"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 338,
       "length": 16,
       "value": "12"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Error\/APRErrorType.swift",
       "kind": "IntegerLiteral",
       "offset": 364,
       "length": 15,
       "value": "13"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
       "kind": "IntegerLiteral",
-      "offset": 2562,
+      "offset": 2678,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
       "kind": "BooleanLiteral",
-      "offset": 2595,
+      "offset": 2711,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
       "kind": "BooleanLiteral",
-      "offset": 3152,
+      "offset": 3268,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
       "kind": "BooleanLiteral",
-      "offset": 3191,
+      "offset": 3307,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
       "kind": "BooleanLiteral",
-      "offset": 3224,
+      "offset": 3340,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1108,
+      "offset": 1210,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1245,
+      "offset": 1347,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1543,
+      "offset": 1645,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1926,
+      "offset": 2028,
       "length": 34,
       "value": "\"appier_interstitial_button_close\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1970,
+      "offset": 2072,
       "length": 5,
       "value": "\"png\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1980,
+      "offset": 2082,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "StringLiteral",
-      "offset": 2084,
+      "offset": 2186,
       "length": 7,
       "value": "\"Close\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2245,
+      "offset": 2389,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2350,
+      "offset": 2494,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2394,
+      "offset": 2538,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 5755,
+      "offset": 5977,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 59,
       "length": 7,
       "value": "\"DEBUG\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 83,
       "length": 6,
       "value": "\"INFO\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 109,
       "length": 9,
       "value": "\"WARNING\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 136,
       "length": 7,
       "value": "\"ERROR\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 314,
       "length": 10,
       "value": "\"APRDebug\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 329,
       "length": 5,
       "value": "\"YES\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 544,
       "length": 9,
       "value": "\"Ads SDK\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Logger\/APRLogger.swift",
       "kind": "StringLiteral",
       "offset": 1355,
       "length": 29,
       "value": "\"yyyy-MM-dd HH:mm:ss.SSSSSSZ\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
       "offset": 3305,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
       "offset": 4262,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
       "offset": 4534,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "StringLiteral",
       "offset": 4790,
       "length": 25,
       "value": "\"com.appier.nativead.tap\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "BooleanLiteral",
       "offset": 5080,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "BooleanLiteral",
       "offset": 5199,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
       "offset": 22492,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
       "offset": 22660,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
       "offset": 22828,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
       "kind": "IntegerLiteral",
       "offset": 156,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
       "kind": "IntegerLiteral",
       "offset": 159,
       "length": 3,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
       "kind": "IntegerLiteral",
       "offset": 164,
       "length": 5,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/APRTestMode.swift",
       "kind": "IntegerLiteral",
       "offset": 171,
       "length": 16,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/AdRequestQuery.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/AdRequestQuery.swift",
       "kind": "Array",
       "offset": 112,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/AppierAdsConfiguration.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/AppierAdsConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 231,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/AppierAdsConfiguration.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/AppierAdsConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 461,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/AppierAdsConfiguration.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/AppierAdsConfiguration.swift",
       "kind": "Array",
       "offset": 1104,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
       "kind": "StringLiteral",
       "offset": 394,
       "length": 18,
       "value": "\"\/v1\/sdk\/ios\/init\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
       "kind": "StringLiteral",
       "offset": 437,
       "length": 12,
       "value": "\"\/v1\/sdk\/ad\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
       "kind": "StringLiteral",
       "offset": 476,
       "length": 16,
       "value": "\"\/v2\/sdk\/ios\/ad\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
       "kind": "StringLiteral",
       "offset": 522,
       "length": 18,
       "value": "\"itunes.apple.com\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Network\/AppierAdsDomain.swift",
       "kind": "StringLiteral",
       "offset": 575,
       "length": 9,
       "value": "\"\/lookup\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/AppierAdsVersion.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/AppierAdsVersion.swift",
       "kind": "StringLiteral",
       "offset": 649,
       "length": 7,
       "value": "\"2.2.0\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/AppierBaseAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/AppierBaseAd.swift",
       "kind": "BooleanLiteral",
       "offset": 202,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Security\/AprXorEnc.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Security\/AprXorEnc.swift",
       "kind": "StringLiteral",
       "offset": 666,
       "length": 5,
       "value": "\"ae1\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Security\/AprXorEnc.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Security\/AprXorEnc.swift",
       "kind": "StringLiteral",
       "offset": 707,
       "length": 66,
       "value": "\"6cxqx3vRwA41I8FvZFTjS55xWj5mjvVX2CfV0UP5ywgv0nZ6PoDUeH_it986sZWz\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Security\/AprXorEnc.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Security\/AprXorEnc.swift",
       "kind": "IntegerLiteral",
       "offset": 821,
       "length": 2,
       "value": "48"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Information\/Network\/CellularService.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Information\/Network\/CellularService.swift",
       "kind": "Array",
       "offset": 173,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/ConsentStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/ConsentStatus.swift",
       "kind": "StringLiteral",
       "offset": 112,
       "length": 14,
       "value": "\"explicit_yes\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/ConsentStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/ConsentStatus.swift",
       "kind": "StringLiteral",
       "offset": 207,
       "length": 13,
       "value": "\"explicit_no\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/ConsentStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/ConsentStatus.swift",
       "kind": "StringLiteral",
       "offset": 383,
       "length": 9,
       "value": "\"unknown\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/CreativeTapMonitor.swift",
+      "kind": "IntegerLiteral",
+      "offset": 661,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/CreativeTapMonitor.swift",
+      "kind": "IntegerLiteral",
+      "offset": 802,
+      "length": 2,
+      "value": "45"
+    },
+    {
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/CreativeTapMonitor.swift",
+      "kind": "Dictionary",
+      "offset": 1434,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 994,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 1046,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 1052,
       "length": 3,
       "value": "399"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Model\/InitializationResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Model\/InitializationResponse.swift",
       "kind": "StringLiteral",
       "offset": 211,
       "length": 12,
       "value": "\"skadnetids\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Interstitial\/Model\/InterstitialAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Interstitial\/Model\/InterstitialAdModel.swift",
       "kind": "StringLiteral",
       "offset": 289,
       "length": 7,
       "value": "\"skadn\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Logger\/LogMessage.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Logger\/LogMessage.swift",
       "kind": "StringLiteral",
       "offset": 570,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 963,
       "length": 5,
       "value": "\"clk\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1003,
       "length": 12,
       "value": "\"impTracker\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1045,
       "length": 12,
       "value": "\"clkTracker\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1089,
       "length": 7,
       "value": "\"skadn\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1121,
       "length": 8,
       "value": "\"native\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1598,
       "length": 6,
       "value": "\"text\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1637,
       "length": 9,
       "value": "\"ctaText\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1737,
       "length": 24,
       "value": "\"privacyInformationIcon\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Model\/NativeAdModel.swift",
       "kind": "StringLiteral",
       "offset": 1797,
       "length": 24,
       "value": "\"privacyInformationLink\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 638,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
       "kind": "StringLiteral",
       "offset": 3117,
       "length": 13,
       "value": "\"sdk_version\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
       "kind": "StringLiteral",
       "offset": 3709,
       "length": 15,
       "value": "\"coppa_applies\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
       "kind": "StringLiteral",
       "offset": 3761,
       "length": 24,
       "value": "\"current_consent_status\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
       "kind": "StringLiteral",
       "offset": 3818,
       "length": 20,
       "value": "\"force_gdpr_applies\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Loader\/NativeAdRequest.swift",
       "kind": "StringLiteral",
       "offset": 3866,
       "length": 14,
       "value": "\"gdpr_applies\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
       "kind": "StringLiteral",
       "offset": 1838,
       "length": 5,
       "value": "\"400\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
       "kind": "StringLiteral",
       "offset": 1873,
       "length": 5,
       "value": "\"401\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
       "kind": "StringLiteral",
       "offset": 1909,
       "length": 5,
       "value": "\"402\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
       "kind": "StringLiteral",
       "offset": 1943,
       "length": 5,
       "value": "\"403\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
       "kind": "StringLiteral",
       "offset": 1977,
       "length": 5,
       "value": "\"405\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
       "kind": "StringLiteral",
       "offset": 2007,
       "length": 5,
       "value": "\"430\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
       "kind": "StringLiteral",
       "offset": 2038,
       "length": 5,
       "value": "\"431\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
       "kind": "Array",
       "offset": 4439,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdMapper.swift",
       "kind": "Array",
       "offset": 1356,
       "length": 62,
       "value": "[\"video\/mp4\", \"video\/quicktime\", \"video\/x-m4v\"]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdMapper.swift",
       "kind": "BooleanLiteral",
       "offset": 1688,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdMapper.swift",
       "kind": "BooleanLiteral",
       "offset": 1736,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdMapper.swift",
       "kind": "BooleanLiteral",
       "offset": 1783,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdMapper.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdMapper.swift",
       "kind": "IntegerLiteral",
       "offset": 1846,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4248,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4407,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4447,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4486,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4673,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4863,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 4901,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 5170,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
       "kind": "FloatLiteral",
       "offset": 5993,
       "length": 3,
       "value": "0.2"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 6845,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 24001,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
       "kind": "FloatLiteral",
       "offset": 483,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
       "kind": "FloatLiteral",
       "offset": 718,
       "length": 4,
       "value": "0.45"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
       "kind": "FloatLiteral",
       "offset": 825,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 1011,
       "length": 4,
       "value": "1000"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 2911,
       "length": 4,
       "value": "5000"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 3029,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 3111,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlayabilityCheck.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlayabilityCheck.swift",
       "kind": "Array",
       "offset": 7746,
       "length": 22,
       "value": "[\"playable\", \"tracks\"]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlayabilityCheck.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlayabilityCheck.swift",
       "kind": "BooleanLiteral",
       "offset": 12545,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackState.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackState.swift",
       "kind": "BooleanLiteral",
       "offset": 3846,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackState.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackState.swift",
       "kind": "BooleanLiteral",
       "offset": 3886,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackState.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackState.swift",
       "kind": "IntegerLiteral",
       "offset": 3934,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
       "kind": "IntegerLiteral",
       "offset": 222,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
       "kind": "IntegerLiteral",
       "offset": 259,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
       "kind": "IntegerLiteral",
       "offset": 311,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
       "kind": "BooleanLiteral",
       "offset": 352,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
       "kind": "IntegerLiteral",
       "offset": 400,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
       "kind": "BooleanLiteral",
       "offset": 434,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
       "kind": "BooleanLiteral",
       "offset": 552,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
       "kind": "BooleanLiteral",
       "offset": 587,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
       "kind": "IntegerLiteral",
       "offset": 632,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoPlaybackTiming.swift",
       "kind": "IntegerLiteral",
       "offset": 662,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 325,
       "length": 6,
       "value": "\"none\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 360,
       "length": 6,
       "value": "\"wifi\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 416,
       "length": 10,
       "value": "\"cellular\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 461,
       "length": 4,
       "value": "\"2g\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 500,
       "length": 4,
       "value": "\"3g\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 539,
       "length": 4,
       "value": "\"4g\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Information\/Network\/NetworkStatus.swift",
       "kind": "StringLiteral",
       "offset": 578,
       "length": 4,
       "value": "\"5g\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 46,
       "length": 4,
       "value": "\"ia\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 69,
       "length": 8,
       "value": "\"bundle\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 99,
       "length": 6,
       "value": "\"type\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 133,
       "length": 5,
       "value": "\"lat\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 157,
       "length": 8,
       "value": "\"locale\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 188,
       "length": 13,
       "value": "\"sdk_version\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 224,
       "length": 5,
       "value": "\"osv\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 258,
       "length": 9,
       "value": "\"min_osv\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 295,
       "length": 10,
       "value": "\"conntype\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 325,
       "length": 9,
       "value": "\"country\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 357,
       "length": 10,
       "value": "\"operator\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 392,
       "length": 15,
       "value": "\"operator_name\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 432,
       "length": 14,
       "value": "\"gdpr_applies\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 475,
       "length": 20,
       "value": "\"force_gdpr_applies\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 521,
       "length": 24,
       "value": "\"current_consent_status\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 570,
       "length": 15,
       "value": "\"coppa_applies\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 610,
       "length": 4,
       "value": "\"sw\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 639,
       "length": 4,
       "value": "\"sh\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 673,
       "length": 4,
       "value": "\"so\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 702,
       "length": 4,
       "value": "\"cb\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 755,
       "length": 11,
       "value": "\"predictid\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 787,
       "length": 11,
       "value": "\"test_mode\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 841,
       "length": 8,
       "value": "\"zoneid\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 873,
       "length": 3,
       "value": "\"w\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 901,
       "length": 3,
       "value": "\"h\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 929,
       "length": 14,
       "value": "\"interstitial\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 993,
       "length": 10,
       "value": "\"adunitid\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 1050,
       "length": 5,
       "value": "\"hwv\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 1075,
       "length": 9,
       "value": "\"pxratio\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 1109,
       "length": 14,
       "value": "\"batterylevel\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Base\/RequestQuery\/QueryParameter.swift",
       "kind": "StringLiteral",
       "offset": 1144,
       "length": 10,
       "value": "\"charging\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 292,
       "length": 10,
       "value": "\"fidelity\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 663,
       "length": 9,
       "value": "\"version\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 700,
       "length": 9,
       "value": "\"network\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 758,
       "length": 12,
       "value": "\"itunesitem\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 796,
       "length": 11,
       "value": "\"sourceapp\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 836,
       "length": 11,
       "value": "\"fidelity1\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Model\/SKAdNetworkDataResponse.swift",
       "kind": "StringLiteral",
       "offset": 875,
       "length": 11,
       "value": "\"fidelity0\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
       "kind": "StringLiteral",
       "offset": 49,
       "length": 5,
       "value": "\"1.0\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
       "kind": "StringLiteral",
       "offset": 70,
       "length": 5,
       "value": "\"2.0\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
       "kind": "StringLiteral",
       "offset": 91,
       "length": 5,
       "value": "\"2.2\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
       "kind": "StringLiteral",
       "offset": 112,
       "length": 5,
       "value": "\"3.0\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/APRAds\/Configuration\/SKAdNetworkVersion.swift",
       "kind": "StringLiteral",
       "offset": 133,
       "length": 5,
       "value": "\"4.0\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Information\/TrackingAuthorization.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Information\/TrackingAuthorization.swift",
       "kind": "StringLiteral",
       "offset": 127,
       "length": 38,
       "value": "\"00000000-0000-0000-0000-000000000000\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/VideoQuartileTracker.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/VideoQuartileTracker.swift",
       "kind": "Array",
       "offset": 718,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/VideoQuartileTracker.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/VideoQuartileTracker.swift",
       "kind": "Array",
       "offset": 829,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/VideoQuartileTracker.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/Ad\/Native\/Video\/VideoQuartileTracker.swift",
       "kind": "Array",
       "offset": 943,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/WebViewJS\/WebViewJS.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/WebViewJS\/WebViewJS.swift",
       "kind": "StringLiteral",
       "offset": 104,
       "length": 218,
       "value": "\"var aiqMobileSdk = { sendData: function(d) { try { var s = { data: d, command: 'data' }; if (window.webkit && window.webkit.messageHandlers) { window.webkit.messageHandlers.aiqua.postMessage(s) } } catch (err) {} } }\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/WebViewJS\/WebViewJS.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/WebViewJS\/WebViewJS.swift",
       "kind": "StringLiteral",
       "offset": 357,
       "length": 435,
       "value": "\"document.addEventListener('click',function(e){e.preventDefault();var t=e.target||e.srcElement,a={};if(t.hasAttribute('aiq-deeplink')){var i=t.getAttribute('aiq-deeplink');i&&(a.deeplink=i)}var n=t.hasAttribute('aiq-close'),r=t.hasAttribute('aiq-close-kill');if(a.closePermanent=r,a.close=n,t.hasAttribute('aiq-event-name')){var s=t.getAttribute('aiq-event-name');a.eventName=s}Object.keys(a).length&&aiqMobileSdk.sendData(a)},false);\""
     },
     {
-      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.SLFW73qaP4\/ads\/AppierAdsSdk\/WebViewJS\/WebViewJS.swift",
+      "filePath": "\/var\/folders\/sh\/cc5wk1356gn3bm1fmc74cd6c0000gp\/T\/tmp.kBlqy5bZ2p\/ads\/AppierAdsSdk\/WebViewJS\/WebViewJS.swift",
       "kind": "StringLiteral",
       "offset": 825,
       "length": 251,
